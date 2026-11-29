@@ -1,0 +1,2403 @@
+[
+  {
+    "script": "sync_aliceescape_db",
+    "cafe_id": "338628640",
+    "started_at": "2026-11-28T10:12:29.102363+00:00",
+    "status": "smoke_pass",
+    "seconds": 20.477946
+  },
+  {
+    "script": "sync_amazed_db",
+    "cafe_id": "2138418097",
+    "started_at": "2026-11-22T09:50:33.184968+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.027131
+  },
+  {
+    "script": "sync_ccescapezone_db",
+    "cafe_id": "230738333",
+    "started_at": "2026-11-28T10:12:18.651272+00:00",
+    "status": "error",
+    "seconds": 2.44815
+  },
+  {
+    "script": "sync_chaosesc_db",
+    "cafe_id": "431508316",
+    "started_at": "2026-11-28T10:12:17.419784+00:00",
+    "status": "smoke_pass",
+    "seconds": 17.599576
+  },
+  {
+    "script": "sync_clevertown_db",
+    "cafe_id": "949587061",
+    "started_at": "2026-11-28T10:12:04.141572+00:00",
+    "status": "smoke_pass",
+    "seconds": 20.417489
+  },
+  {
+    "script": "sync_codegarosu_db",
+    "cafe_id": "522639283",
+    "started_at": "2026-11-28T10:12:17.685129+00:00",
+    "status": "smoke_pass",
+    "seconds": 10.75627
+  },
+  {
+    "script": "sync_codek_db",
+    "cafe_id": "1475074228",
+    "started_at": "2026-11-28T10:12:26.840095+00:00",
+    "status": "smoke_pass",
+    "seconds": 10.057319
+  },
+  {
+    "script": "sync_codek_db",
+    "cafe_id": "official_codek_S1",
+    "started_at": "2026-11-28T10:22:23.358796+00:00",
+    "status": "smoke_pass",
+    "seconds": 18.270713
+  },
+  {
+    "script": "sync_codek_db",
+    "cafe_id": "official_codek_S3",
+    "started_at": "2026-11-28T10:22:48.447998+00:00",
+    "status": "smoke_pass",
+    "seconds": 8.290631
+  },
+  {
+    "script": "sync_deepthinker_db",
+    "cafe_id": "1442041275",
+    "started_at": "2026-11-28T10:23:19.432975+00:00",
+    "status": "needs_review",
+    "seconds": 11.288013
+  },
+  {
+    "script": "sync_doorescape_db",
+    "cafe_id": "1460830485",
+    "started_at": "2026-11-28T10:24:08.817590+00:00",
+    "status": "smoke_pass",
+    "seconds": 3.810415
+  },
+  {
+    "script": "sync_doorescape_db",
+    "cafe_id": "153136502",
+    "started_at": "2026-11-28T10:24:32.988607+00:00",
+    "status": "smoke_pass",
+    "seconds": 2.87223
+  },
+  {
+    "script": "sync_doorescape_db",
+    "cafe_id": "1836271694",
+    "started_at": "2026-11-28T10:24:38.686225+00:00",
+    "status": "smoke_pass",
+    "seconds": 5.711778
+  },
+  {
+    "script": "sync_doorescape_db",
+    "cafe_id": "190103388",
+    "started_at": "2026-11-28T10:12:29.102559+00:00",
+    "status": "smoke_pass",
+    "seconds": 5.018469
+  },
+  {
+    "script": "sync_doorescape_db",
+    "cafe_id": "2058736611",
+    "started_at": "2026-11-28T10:12:18.651850+00:00",
+    "status": "smoke_pass",
+    "seconds": 3.713111
+  },
+  {
+    "script": "sync_doorescape_db",
+    "cafe_id": "27609271",
+    "started_at": "2026-11-28T10:12:17.419877+00:00",
+    "status": "smoke_pass",
+    "seconds": 4.104712
+  },
+  {
+    "script": "sync_doorescape_db",
+    "cafe_id": "691418241",
+    "started_at": "2026-11-28T10:12:04.141398+00:00",
+    "status": "smoke_pass",
+    "seconds": 4.094898
+  },
+  {
+    "script": "sync_doorescape_db",
+    "cafe_id": "765336936",
+    "started_at": "2026-11-28T10:12:17.684949+00:00",
+    "status": "smoke_pass",
+    "seconds": 3.793267
+  },
+  {
+    "script": "sync_dpsnnn_db",
+    "cafe_id": "259983085",
+    "started_at": "2026-11-28T10:12:26.839904+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.399902
+  },
+  {
+    "script": "sync_dpsnnn_db",
+    "cafe_id": "377197835",
+    "started_at": "2026-11-28T10:22:23.358396+00:00",
+    "status": "smoke_pass",
+    "seconds": 14.553353
+  },
+  {
+    "script": "sync_dreampicnic_db",
+    "cafe_id": "1767938917",
+    "started_at": "2026-11-28T10:22:48.447840+00:00",
+    "status": "smoke_pass",
+    "seconds": 12.256994
+  },
+  {
+    "script": "sync_dreampicnic_db",
+    "cafe_id": "59939450",
+    "started_at": "2026-11-28T10:23:19.433315+00:00",
+    "status": "smoke_pass",
+    "seconds": 10.37287
+  },
+  {
+    "script": "sync_escapecity_db",
+    "cafe_id": "1363823824",
+    "started_at": "2026-11-28T10:24:08.817033+00:00",
+    "status": "smoke_pass",
+    "seconds": 63.42295
+  },
+  {
+    "script": "sync_escapecity_db",
+    "cafe_id": "1444854771",
+    "started_at": "2026-11-28T10:24:32.988399+00:00",
+    "status": "smoke_pass",
+    "seconds": 88.59352
+  },
+  {
+    "script": "sync_escapecity_db",
+    "cafe_id": "1834149457",
+    "started_at": "2026-11-28T10:24:38.686068+00:00",
+    "status": "smoke_pass",
+    "seconds": 46.2248
+  },
+  {
+    "script": "sync_escapecity_db",
+    "cafe_id": "926754766",
+    "started_at": "2026-11-28T10:12:48.818447+00:00",
+    "status": "smoke_pass",
+    "seconds": 78.753858
+  },
+  {
+    "script": "sync_escapedetective_db",
+    "cafe_id": "779900297",
+    "started_at": "2026-11-28T10:12:30.305642+00:00",
+    "status": "smoke_pass",
+    "seconds": 52.101975
+  },
+  {
+    "script": "sync_escapehouse_db",
+    "cafe_id": "340303350",
+    "started_at": "2026-11-28T10:12:35.689535+00:00",
+    "status": "smoke_pass",
+    "seconds": 12.926355
+  },
+  {
+    "script": "sync_escapers_db",
+    "cafe_id": "969459474",
+    "started_at": "2026-11-28T10:12:21.607436+00:00",
+    "status": "needs_review",
+    "seconds": 1.765528
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "100018735",
+    "started_at": "2026-11-28T10:12:35.546859+00:00",
+    "status": "smoke_pass",
+    "seconds": 27.323027
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1019017181",
+    "started_at": "2026-11-28T10:12:51.576461+00:00",
+    "status": "smoke_pass",
+    "seconds": 27.100701
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1023995566",
+    "started_at": "2026-11-28T10:22:49.421397+00:00",
+    "status": "smoke_pass",
+    "seconds": 37.242561
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1097124167",
+    "started_at": "2026-11-28T10:23:12.129017+00:00",
+    "status": "smoke_pass",
+    "seconds": 60.795533
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1124781432",
+    "started_at": "2026-11-28T10:23:37.339838+00:00",
+    "status": "smoke_pass",
+    "seconds": 31.819447
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1224388097",
+    "started_at": "2026-11-28T10:24:25.021584+00:00",
+    "status": "smoke_pass",
+    "seconds": 53.062239
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1252080396",
+    "started_at": "2026-11-28T10:24:45.479873+00:00",
+    "status": "smoke_pass",
+    "seconds": 52.274288
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1266197087",
+    "started_at": "2026-11-28T10:25:00.120032+00:00",
+    "status": "needs_review",
+    "seconds": 44.318321
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1277196871",
+    "started_at": "2026-11-28T10:13:04.412931+00:00",
+    "status": "smoke_pass",
+    "seconds": 27.490391
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1358303820",
+    "started_at": "2026-11-28T10:12:37.677962+00:00",
+    "status": "smoke_pass",
+    "seconds": 27.205314
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1411698841",
+    "started_at": "2026-11-28T10:12:49.222973+00:00",
+    "status": "smoke_pass",
+    "seconds": 44.16285
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1415278100",
+    "started_at": "2026-11-28T10:12:31.903009+00:00",
+    "status": "smoke_pass",
+    "seconds": 10.748641
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1448469234",
+    "started_at": "2026-11-28T10:15:51.480047+00:00",
+    "status": "smoke_pass",
+    "seconds": 44.102736
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1458988059",
+    "started_at": "2026-11-28T10:16:13.077409+00:00",
+    "status": "smoke_pass",
+    "seconds": 35.065477
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1459848720",
+    "started_at": "2026-11-28T10:25:48.405801+00:00",
+    "status": "smoke_pass",
+    "seconds": 44.116296
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1488706210",
+    "started_at": "2026-11-28T10:27:40.176802+00:00",
+    "status": "smoke_pass",
+    "seconds": 19.05464
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1495650283",
+    "started_at": "2026-11-28T10:26:48.677875+00:00",
+    "status": "smoke_pass",
+    "seconds": 37.938688
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1501825629",
+    "started_at": "2026-11-28T10:28:04.796819+00:00",
+    "status": "smoke_pass",
+    "seconds": 38.273175
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1502372343",
+    "started_at": "2026-11-28T10:28:49.916507+00:00",
+    "status": "smoke_pass",
+    "seconds": 39.332954
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1544141348",
+    "started_at": "2026-11-28T10:28:57.017203+00:00",
+    "status": "smoke_pass",
+    "seconds": 35.735127
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1560724472",
+    "started_at": "2026-11-28T10:17:08.387510+00:00",
+    "status": "smoke_pass",
+    "seconds": 52.753099
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1574310774",
+    "started_at": "2026-11-28T10:16:23.289454+00:00",
+    "status": "smoke_pass",
+    "seconds": 43.421616
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1611418578",
+    "started_at": "2026-11-28T10:17:45.867285+00:00",
+    "status": "smoke_pass",
+    "seconds": 19.150207
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "163640808",
+    "started_at": "2026-11-28T10:16:09.418615+00:00",
+    "status": "smoke_pass",
+    "seconds": 19.036685
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "164116124",
+    "started_at": "2026-11-28T10:17:42.765083+00:00",
+    "status": "smoke_pass",
+    "seconds": 10.749889
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1682203426",
+    "started_at": "2026-11-28T10:17:39.138218+00:00",
+    "status": "smoke_pass",
+    "seconds": 19.538009
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "170158027",
+    "started_at": "2026-11-28T10:27:11.536702+00:00",
+    "status": "smoke_pass",
+    "seconds": 56.357516
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1741880444",
+    "started_at": "2026-11-28T10:28:50.651147+00:00",
+    "status": "smoke_pass",
+    "seconds": 35.688296
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1856406910",
+    "started_at": "2026-11-28T10:27:56.779009+00:00",
+    "status": "smoke_pass",
+    "seconds": 38.214398
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1865048385",
+    "started_at": "2026-11-28T10:29:18.876156+00:00",
+    "status": "smoke_pass",
+    "seconds": 36.926189
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1871864524",
+    "started_at": "2026-11-28T10:29:51.062235+00:00",
+    "status": "smoke_pass",
+    "seconds": 31.784043
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1900192470",
+    "started_at": "2026-11-28T10:29:52.492705+00:00",
+    "status": "smoke_pass",
+    "seconds": 36.206658
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1945917235",
+    "started_at": "2026-11-28T10:18:14.572873+00:00",
+    "status": "smoke_pass",
+    "seconds": 44.392436
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1973717836",
+    "started_at": "2026-11-28T10:17:14.794408+00:00",
+    "status": "smoke_pass",
+    "seconds": 52.575052
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1992606174",
+    "started_at": "2026-11-28T10:18:48.963352+00:00",
+    "status": "smoke_pass",
+    "seconds": 52.377033
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "2011481622",
+    "started_at": "2026-11-28T10:17:17.156702+00:00",
+    "status": "smoke_pass",
+    "seconds": 48.317907
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "202030183",
+    "started_at": "2026-11-28T10:18:16.697539+00:00",
+    "status": "smoke_pass",
+    "seconds": 35.784894
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "2102768222",
+    "started_at": "2026-11-28T10:18:39.336493+00:00",
+    "status": "smoke_pass",
+    "seconds": 27.198255
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "2138163704",
+    "started_at": "2026-11-28T10:28:18.669752+00:00",
+    "status": "smoke_pass",
+    "seconds": 37.205733
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "215947527",
+    "started_at": "2026-11-28T10:29:41.866445+00:00",
+    "status": "smoke_pass",
+    "seconds": 43.303564
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "2200000001",
+    "started_at": "2026-11-28T10:28:45.466174+00:00",
+    "status": "smoke_pass",
+    "seconds": 16.720961
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "27413260",
+    "started_at": "2026-11-28T10:30:08.190041+00:00",
+    "status": "smoke_pass",
+    "seconds": 29.608624
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "27575809",
+    "started_at": "2026-11-28T10:30:32.895080+00:00",
+    "status": "smoke_pass",
+    "seconds": 31.483401
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "27607543",
+    "started_at": "2026-11-28T10:30:50.310676+00:00",
+    "status": "smoke_pass",
+    "seconds": 52.759023
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "284779798",
+    "started_at": "2026-11-28T10:19:13.255091+00:00",
+    "status": "smoke_pass",
+    "seconds": 69.228189
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "332798783",
+    "started_at": "2026-11-28T10:18:21.844623+00:00",
+    "status": "smoke_pass",
+    "seconds": 60.686211
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "401872428",
+    "started_at": "2026-11-28T10:19:56.183959+00:00",
+    "status": "smoke_pass",
+    "seconds": 34.892946
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "40766168",
+    "started_at": "2026-11-28T10:18:31.855865+00:00",
+    "status": "smoke_pass",
+    "seconds": 31.932405
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "422613765",
+    "started_at": "2026-11-28T10:19:07.732498+00:00",
+    "status": "smoke_pass",
+    "seconds": 10.742161
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "451924760",
+    "started_at": "2026-11-28T10:22:49.142308+00:00",
+    "status": "smoke_pass",
+    "seconds": 43.829331
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "570199530",
+    "started_at": "2026-11-28T10:31:07.923188+00:00",
+    "status": "smoke_pass",
+    "seconds": 85.102708
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "617331855",
+    "started_at": "2026-11-28T10:33:23.592039+00:00",
+    "status": "smoke_pass",
+    "seconds": 52.520261
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "625095198",
+    "started_at": "2026-11-28T10:31:31.497301+00:00",
+    "status": "smoke_pass",
+    "seconds": 39.661733
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "628138029",
+    "started_at": "2026-11-28T10:33:25.345627+00:00",
+    "status": "smoke_pass",
+    "seconds": 29.61467
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "632336157",
+    "started_at": "2026-11-28T10:33:25.785665+00:00",
+    "status": "smoke_pass",
+    "seconds": 16.598304
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "657876723",
+    "started_at": "2026-11-28T10:34:31.150616+00:00",
+    "status": "smoke_pass",
+    "seconds": 10.638214
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "665041653",
+    "started_at": "2026-11-28T10:22:25.508653+00:00",
+    "status": "smoke_pass",
+    "seconds": 62.275888
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "704757588",
+    "started_at": "2026-11-28T10:21:25.704797+00:00",
+    "status": "smoke_pass",
+    "seconds": 27.370543
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "713424921",
+    "started_at": "2026-11-28T10:22:35.838846+00:00",
+    "status": "smoke_pass",
+    "seconds": 44.100475
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "716654663",
+    "started_at": "2026-11-28T10:20:58.794697+00:00",
+    "status": "smoke_pass",
+    "seconds": 39.52646
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "727312827",
+    "started_at": "2026-11-28T10:21:37.635254+00:00",
+    "status": "smoke_pass",
+    "seconds": 36.22717
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "746135486",
+    "started_at": "2026-11-28T10:19:21.416877+00:00",
+    "status": "smoke_pass",
+    "seconds": 44.06123
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "776644226",
+    "started_at": "2026-11-28T10:29:05.995226+00:00",
+    "status": "smoke_pass",
+    "seconds": 22.082582
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "786094598",
+    "started_at": "2026-11-28T10:30:33.783858+00:00",
+    "status": "smoke_pass",
+    "seconds": 44.157665
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "802938757",
+    "started_at": "2026-11-28T10:29:11.759799+00:00",
+    "status": "smoke_pass",
+    "seconds": 31.552855
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "836762242",
+    "started_at": "2026-11-28T10:30:45.865957+00:00",
+    "status": "smoke_pass",
+    "seconds": 59.462843
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "841734382",
+    "started_at": "2026-11-28T10:31:13.610084+00:00",
+    "status": "smoke_pass",
+    "seconds": 38.690863
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "901719185",
+    "started_at": "2026-11-28T10:31:58.335241+00:00",
+    "status": "smoke_pass",
+    "seconds": 27.822616
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "902256384",
+    "started_at": "2026-11-28T10:20:37.068365+00:00",
+    "status": "smoke_pass",
+    "seconds": 27.100998
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "911063716",
+    "started_at": "2026-11-28T10:19:36.962162+00:00",
+    "status": "smoke_pass",
+    "seconds": 44.531862
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "923379950",
+    "started_at": "2026-11-28T10:20:39.029919+00:00",
+    "status": "smoke_pass",
+    "seconds": 35.37773
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "942247508",
+    "started_at": "2026-11-28T10:19:18.400587+00:00",
+    "status": "smoke_pass",
+    "seconds": 26.81621
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "964420524",
+    "started_at": "2026-11-28T10:19:32.288378+00:00",
+    "status": "smoke_pass",
+    "seconds": 36.143564
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_41",
+    "started_at": "2026-11-28T10:20:19.734301+00:00",
+    "status": "smoke_pass",
+    "seconds": 43.953875
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_42",
+    "started_at": "2026-11-28T10:29:35.972088+00:00",
+    "status": "smoke_pass",
+    "seconds": 35.460695
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_43",
+    "started_at": "2026-11-28T10:31:32.343163+00:00",
+    "status": "smoke_pass",
+    "seconds": 27.877893
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_44",
+    "started_at": "2026-11-28T10:29:53.376396+00:00",
+    "status": "smoke_pass",
+    "seconds": 39.163539
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_46",
+    "started_at": "2026-11-28T10:31:56.902254+00:00",
+    "status": "smoke_pass",
+    "seconds": 36.651439
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_47",
+    "started_at": "2026-11-28T10:32:02.903429+00:00",
+    "status": "smoke_pass",
+    "seconds": 31.996031
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_48",
+    "started_at": "2026-11-28T10:32:40.866923+00:00",
+    "status": "smoke_pass",
+    "seconds": 35.752619
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_49",
+    "started_at": "2026-11-28T10:21:17.671564+00:00",
+    "status": "smoke_pass",
+    "seconds": 52.379983
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_50",
+    "started_at": "2026-11-28T10:20:35.946419+00:00",
+    "status": "smoke_pass",
+    "seconds": 35.598465
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_51",
+    "started_at": "2026-11-28T10:21:29.210652+00:00",
+    "status": "smoke_pass",
+    "seconds": 52.641417
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_52",
+    "started_at": "2026-11-28T10:19:57.881494+00:00",
+    "status": "smoke_pass",
+    "seconds": 48.239654
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_53",
+    "started_at": "2026-11-28T10:20:22.561332+00:00",
+    "status": "smoke_pass",
+    "seconds": 60.92506
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_54",
+    "started_at": "2026-11-28T10:21:19.143001+00:00",
+    "status": "smoke_pass",
+    "seconds": 76.465905
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_55",
+    "started_at": "2026-11-28T10:30:21.353479+00:00",
+    "status": "smoke_pass",
+    "seconds": 35.450287
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_56",
+    "started_at": "2026-11-28T10:32:14.489166+00:00",
+    "status": "smoke_pass",
+    "seconds": 52.698758
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_57",
+    "started_at": "2026-11-28T10:30:42.162006+00:00",
+    "status": "smoke_pass",
+    "seconds": 38.712226
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_58",
+    "started_at": "2026-11-28T10:32:44.959650+00:00",
+    "status": "smoke_pass",
+    "seconds": 29.59738
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_69",
+    "started_at": "2026-11-28T10:32:44.897432+00:00",
+    "status": "smoke_pass",
+    "seconds": 31.372326
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_roomsa_83",
+    "started_at": "2026-11-28T10:33:30.930227+00:00",
+    "status": "smoke_pass",
+    "seconds": 44.196056
+  },
+  {
+    "script": "sync_escbangtalul_db",
+    "cafe_id": "1314964065",
+    "started_at": "2026-11-28T10:13:47.401384+00:00",
+    "status": "needs_review",
+    "seconds": 10.035727
+  },
+  {
+    "script": "sync_escbangtalul_db",
+    "cafe_id": "2024880532",
+    "started_at": "2026-11-28T10:13:18.645188+00:00",
+    "status": "needs_review",
+    "seconds": 10.310032
+  },
+  {
+    "script": "sync_escbangtalul_db",
+    "cafe_id": "27559974",
+    "started_at": "2026-11-28T10:13:02.582720+00:00",
+    "status": "needs_review",
+    "seconds": 10.301642
+  },
+  {
+    "script": "sync_exodus_current_db",
+    "cafe_id": "103606910",
+    "started_at": "2026-11-28T10:12:37.236096+00:00",
+    "status": "smoke_pass",
+    "seconds": 2.024709
+  },
+  {
+    "script": "sync_fantastrick_db",
+    "cafe_id": "1421844037",
+    "started_at": "2026-11-28T10:12:42.970379+00:00",
+    "status": "smoke_pass",
+    "seconds": 4.664324
+  },
+  {
+    "script": "sync_fantastrick_db",
+    "cafe_id": "192767471",
+    "started_at": "2026-11-28T10:12:55.528018+00:00",
+    "status": "smoke_pass",
+    "seconds": 4.87527
+  },
+  {
+    "script": "sync_fantastrick_db",
+    "cafe_id": "2020129484",
+    "started_at": "2026-11-28T10:22:52.380766+00:00",
+    "status": "smoke_pass",
+    "seconds": 6.250602
+  },
+  {
+    "script": "sync_frankantique_db",
+    "cafe_id": "874592991",
+    "started_at": "2026-11-28T10:23:14.777380+00:00",
+    "status": "smoke_pass",
+    "seconds": 42.137918
+  },
+  {
+    "script": "sync_fuzzyline_db",
+    "cafe_id": "1944665207",
+    "started_at": "2026-11-28T10:23:39.987558+00:00",
+    "status": "smoke_pass",
+    "seconds": 16.107743
+  },
+  {
+    "script": "sync_fuzzyline_db",
+    "cafe_id": "554838835",
+    "started_at": "2026-11-28T10:25:22.977002+00:00",
+    "status": "smoke_pass",
+    "seconds": 10.304945
+  },
+  {
+    "script": "sync_horrorswitch_db",
+    "cafe_id": "289742025",
+    "started_at": "2026-11-28T10:25:46.879743+00:00",
+    "status": "smoke_pass",
+    "seconds": 12.887202
+  },
+  {
+    "script": "sync_jigobyeol_db",
+    "cafe_id": "2070697879",
+    "started_at": "2026-11-28T10:25:38.820252+00:00",
+    "status": "smoke_pass",
+    "seconds": 11.400652
+  },
+  {
+    "script": "sync_jigobyeol_db",
+    "cafe_id": "399012410",
+    "started_at": "2026-11-28T10:14:06.481552+00:00",
+    "status": "smoke_pass",
+    "seconds": 15.028585
+  },
+  {
+    "script": "sync_jigobyeol_db",
+    "cafe_id": "7690632",
+    "started_at": "2026-11-28T10:13:38.365602+00:00",
+    "status": "smoke_pass",
+    "seconds": 3.093785
+  },
+  {
+    "script": "sync_keyescape_db",
+    "cafe_id": "1405262610",
+    "started_at": "2026-11-28T10:13:22.262853+00:00",
+    "status": "smoke_pass",
+    "seconds": 26.382361
+  },
+  {
+    "script": "sync_keyescape_db",
+    "cafe_id": "1637143499",
+    "started_at": "2026-11-28T10:12:53.147807+00:00",
+    "status": "smoke_pass",
+    "seconds": 46.188314
+  },
+  {
+    "script": "sync_keyescape_db",
+    "cafe_id": "1872221698",
+    "started_at": "2026-11-28T10:13:01.991495+00:00",
+    "status": "smoke_pass",
+    "seconds": 30.31708
+  },
+  {
+    "script": "sync_keyescape_db",
+    "cafe_id": "200411443",
+    "started_at": "2026-11-28T10:13:14.292261+00:00",
+    "status": "smoke_pass",
+    "seconds": 26.310639
+  },
+  {
+    "script": "sync_keyescape_db",
+    "cafe_id": "298789057",
+    "started_at": "2026-11-28T10:23:09.646005+00:00",
+    "status": "smoke_pass",
+    "seconds": 23.48641
+  },
+  {
+    "script": "sync_keyescape_db",
+    "cafe_id": "320987184",
+    "started_at": "2026-11-28T10:24:12.749054+00:00",
+    "status": "smoke_pass",
+    "seconds": 26.485794
+  },
+  {
+    "script": "sync_keyescape_db",
+    "cafe_id": "400448256",
+    "started_at": "2026-11-28T10:24:07.124683+00:00",
+    "status": "smoke_pass",
+    "seconds": 15.598753
+  },
+  {
+    "script": "sync_keyescape_db",
+    "cafe_id": "459642234",
+    "started_at": "2026-11-28T10:25:30.730255+00:00",
+    "status": "smoke_pass",
+    "seconds": 23.741149
+  },
+  {
+    "script": "sync_keyescape_db",
+    "cafe_id": "48992610",
+    "started_at": "2026-11-28T10:26:09.764101+00:00",
+    "status": "smoke_pass",
+    "seconds": 28.971229
+  },
+  {
+    "script": "sync_keyescape_db",
+    "cafe_id": "916422770",
+    "started_at": "2026-11-28T10:25:53.649431+00:00",
+    "status": "smoke_pass",
+    "seconds": 18.918259
+  },
+  {
+    "script": "sync_keyescape_db",
+    "cafe_id": "99889048",
+    "started_at": "2026-11-28T10:14:22.095299+00:00",
+    "status": "smoke_pass",
+    "seconds": 18.895262
+  },
+  {
+    "script": "sync_mafiacafe_db",
+    "cafe_id": "1030963843",
+    "started_at": "2026-11-28T10:13:40.407674+00:00",
+    "status": "smoke_pass",
+    "seconds": 2.928982
+  },
+  {
+    "script": "sync_mafiacafe_db",
+    "cafe_id": "1443757324",
+    "started_at": "2026-11-28T10:13:47.665206+00:00",
+    "status": "smoke_pass",
+    "seconds": 2.976732
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "1292714537",
+    "started_at": "2026-11-28T10:12:53.987398+00:00",
+    "status": "smoke_pass",
+    "seconds": 35.027007
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "1397923384",
+    "started_at": "2026-11-28T10:13:16.948982+00:00",
+    "status": "smoke_pass",
+    "seconds": 30.134466
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "1462418270",
+    "started_at": "2026-11-28T10:13:32.041456+00:00",
+    "status": "smoke_pass",
+    "seconds": 30.220246
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "1466171651",
+    "started_at": "2026-11-28T10:23:37.233972+00:00",
+    "status": "smoke_pass",
+    "seconds": 27.93234
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "1559912469",
+    "started_at": "2026-11-28T10:24:27.791687+00:00",
+    "status": "smoke_pass",
+    "seconds": 30.741318
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "164781377",
+    "started_at": "2026-11-28T10:24:18.709870+00:00",
+    "status": "smoke_pass",
+    "seconds": 25.693549
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "1727885052",
+    "started_at": "2026-11-28T10:25:44.054253+00:00",
+    "status": "smoke_pass",
+    "seconds": 29.96578
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "1834906043",
+    "started_at": "2026-11-28T10:26:11.766048+00:00",
+    "status": "smoke_pass",
+    "seconds": 25.451977
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "1850589033",
+    "started_at": "2026-11-28T10:25:55.550261+00:00",
+    "status": "smoke_pass",
+    "seconds": 31.050049
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "1987907479",
+    "started_at": "2026-11-28T10:14:26.659172+00:00",
+    "status": "smoke_pass",
+    "seconds": 29.832646
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "2030700012",
+    "started_at": "2026-11-28T10:13:46.515799+00:00",
+    "status": "smoke_pass",
+    "seconds": 31.235491
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "2039293420",
+    "started_at": "2026-11-28T10:13:58.661239+00:00",
+    "status": "smoke_pass",
+    "seconds": 30.877652
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "27495854",
+    "started_at": "2026-11-28T10:16:31.874678+00:00",
+    "status": "smoke_pass",
+    "seconds": 31.956831
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "27523824",
+    "started_at": "2026-11-28T10:16:35.218531+00:00",
+    "status": "smoke_pass",
+    "seconds": 29.169185
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "671151862",
+    "started_at": "2026-11-28T10:16:27.731445+00:00",
+    "status": "smoke_pass",
+    "seconds": 29.780074
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "751793807",
+    "started_at": "2026-11-28T10:26:01.475559+00:00",
+    "status": "smoke_pass",
+    "seconds": 29.782112
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "870806933",
+    "started_at": "2026-11-28T10:28:06.385343+00:00",
+    "status": "smoke_pass",
+    "seconds": 30.169854
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "886826713",
+    "started_at": "2026-11-28T10:27:03.703760+00:00",
+    "status": "smoke_pass",
+    "seconds": 25.470772
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "967129600",
+    "started_at": "2026-11-28T10:28:28.427123+00:00",
+    "status": "smoke_pass",
+    "seconds": 29.39904
+  },
+  {
+    "script": "sync_masterkey_db",
+    "cafe_id": "97734177",
+    "started_at": "2026-11-28T10:28:55.829308+00:00",
+    "status": "smoke_pass",
+    "seconds": 25.66997
+  },
+  {
+    "script": "sync_movieescape_cokr_db",
+    "cafe_id": "1956789824",
+    "started_at": "2026-11-28T10:26:26.258666+00:00",
+    "status": "smoke_pass",
+    "seconds": 10.328129
+  },
+  {
+    "script": "sync_movieescape_db",
+    "cafe_id": "136198096",
+    "started_at": "2026-11-28T10:14:54.612299+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.211177
+  },
+  {
+    "script": "sync_movieescape_db",
+    "cafe_id": "1609773844",
+    "started_at": "2026-11-28T10:13:51.343897+00:00",
+    "status": "smoke_pass",
+    "seconds": 12.988657
+  },
+  {
+    "script": "sync_movieescape_db",
+    "cafe_id": "1855837227",
+    "started_at": "2026-11-28T10:14:04.447921+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.181612
+  },
+  {
+    "script": "sync_movieescape_db",
+    "cafe_id": "857573680",
+    "started_at": "2026-11-28T10:13:41.688173+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.488702
+  },
+  {
+    "script": "sync_murderparker_db",
+    "cafe_id": "1016102948",
+    "started_at": "2026-11-28T10:13:48.205476+00:00",
+    "status": "smoke_pass",
+    "seconds": 17.023094
+  },
+  {
+    "script": "sync_murderparker_db",
+    "cafe_id": "1250945647",
+    "started_at": "2026-11-28T10:13:57.360396+00:00",
+    "status": "smoke_pass",
+    "seconds": 15.573172
+  },
+  {
+    "script": "sync_murderparker_db",
+    "cafe_id": "130115446",
+    "started_at": "2026-11-28T10:23:44.886034+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.854004
+  },
+  {
+    "script": "sync_murderparker_db",
+    "cafe_id": "1450292038",
+    "started_at": "2026-11-28T10:24:55.928763+00:00",
+    "status": "smoke_pass",
+    "seconds": 14.447575
+  },
+  {
+    "script": "sync_murderparker_db",
+    "cafe_id": "1604521778",
+    "started_at": "2026-11-28T10:24:32.814177+00:00",
+    "status": "smoke_pass",
+    "seconds": 14.3857
+  },
+  {
+    "script": "sync_murderparker_db",
+    "cafe_id": "1788375645",
+    "started_at": "2026-11-28T10:26:06.075485+00:00",
+    "status": "smoke_pass",
+    "seconds": 14.677394
+  },
+  {
+    "script": "sync_murderparker_db",
+    "cafe_id": "1796437751",
+    "started_at": "2026-11-28T10:26:46.743344+00:00",
+    "status": "smoke_pass",
+    "seconds": 12.24775
+  },
+  {
+    "script": "sync_murderparker_db",
+    "cafe_id": "1862264503",
+    "started_at": "2026-11-28T10:26:40.541583+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.642875
+  },
+  {
+    "script": "sync_murderparker_db",
+    "cafe_id": "27545114",
+    "started_at": "2026-11-28T10:15:10.296738+00:00",
+    "status": "smoke_pass",
+    "seconds": 14.107209
+  },
+  {
+    "script": "sync_murderparker_db",
+    "cafe_id": "3373516",
+    "started_at": "2026-11-28T10:14:18.636632+00:00",
+    "status": "smoke_pass",
+    "seconds": 15.387821
+  },
+  {
+    "script": "sync_murderparker_db",
+    "cafe_id": "399727939",
+    "started_at": "2026-11-28T10:14:32.644078+00:00",
+    "status": "smoke_pass",
+    "seconds": 17.830651
+  },
+  {
+    "script": "sync_murderparker_db",
+    "cafe_id": "583591672",
+    "started_at": "2026-11-28T10:13:52.727006+00:00",
+    "status": "smoke_pass",
+    "seconds": 14.937581
+  },
+  {
+    "script": "sync_murderparker_db",
+    "cafe_id": "605934214",
+    "started_at": "2026-11-28T10:16:50.008218+00:00",
+    "status": "smoke_pass",
+    "seconds": 12.875235
+  },
+  {
+    "script": "sync_murderparker_db",
+    "cafe_id": "64956517",
+    "started_at": "2026-11-28T10:16:58.953619+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.291443
+  },
+  {
+    "script": "sync_nextedition_db",
+    "cafe_id": "1108129560",
+    "started_at": "2026-11-28T10:24:08.717450+00:00",
+    "status": "smoke_pass",
+    "seconds": 4.518541
+  },
+  {
+    "script": "sync_nextedition_db",
+    "cafe_id": "1224056973",
+    "started_at": "2026-11-28T10:25:13.779042+00:00",
+    "status": "smoke_pass",
+    "seconds": 7.073734
+  },
+  {
+    "script": "sync_nextedition_db",
+    "cafe_id": "1460924995",
+    "started_at": "2026-11-28T10:24:53.521142+00:00",
+    "status": "smoke_pass",
+    "seconds": 4.992145
+  },
+  {
+    "script": "sync_nextedition_db",
+    "cafe_id": "1678997732",
+    "started_at": "2026-11-28T10:26:25.320550+00:00",
+    "status": "smoke_pass",
+    "seconds": 5.667754
+  },
+  {
+    "script": "sync_nextedition_db",
+    "cafe_id": "1973765277",
+    "started_at": "2026-11-28T10:26:48.247717+00:00",
+    "status": "smoke_pass",
+    "seconds": 5.753506
+  },
+  {
+    "script": "sync_nextedition_db",
+    "cafe_id": "287949141",
+    "started_at": "2026-11-28T10:26:51.304606+00:00",
+    "status": "smoke_pass",
+    "seconds": 6.707316
+  },
+  {
+    "script": "sync_nextedition_db",
+    "cafe_id": "635335984",
+    "started_at": "2026-11-28T10:15:21.908616+00:00",
+    "status": "smoke_pass",
+    "seconds": 6.733534
+  },
+  {
+    "script": "sync_no1escape_db",
+    "cafe_id": "27324626",
+    "started_at": "2026-11-28T10:14:32.291112+00:00",
+    "status": "smoke_pass",
+    "seconds": 10.158823
+  },
+  {
+    "script": "sync_oasisescape_db",
+    "cafe_id": "848848018",
+    "started_at": "2026-11-28T10:14:43.512361+00:00",
+    "status": "smoke_pass",
+    "seconds": 116.703683
+  },
+  {
+    "script": "sync_orangetb_db",
+    "cafe_id": "1908328454",
+    "started_at": "2026-11-28T10:14:07.945741+00:00",
+    "status": "smoke_pass",
+    "seconds": 14.72996
+  },
+  {
+    "script": "sync_orangetb_db",
+    "cafe_id": "363716272",
+    "started_at": "2026-11-28T10:14:00.440444+00:00",
+    "status": "smoke_pass",
+    "seconds": 16.54604
+  },
+  {
+    "script": "sync_panicescape_db",
+    "cafe_id": "27178625",
+    "started_at": "2026-11-28T10:14:18.608563+00:00",
+    "status": "smoke_pass",
+    "seconds": 11.298454
+  },
+  {
+    "script": "sync_play33_db",
+    "cafe_id": "1385414031",
+    "started_at": "2026-11-28T10:24:15.814101+00:00",
+    "status": "smoke_pass",
+    "seconds": 34.692224
+  },
+  {
+    "script": "sync_play33_db",
+    "cafe_id": "official_play33_4",
+    "started_at": "2026-11-28T10:25:24.482038+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.846236
+  },
+  {
+    "script": "sync_play33_db",
+    "cafe_id": "official_play33_5",
+    "started_at": "2026-11-28T10:24:56.896341+00:00",
+    "status": "smoke_pass",
+    "seconds": 53.273464
+  },
+  {
+    "script": "sync_play33_db",
+    "cafe_id": "official_play33_7",
+    "started_at": "2026-11-28T10:26:31.510176+00:00",
+    "status": "smoke_pass",
+    "seconds": 28.16977
+  },
+  {
+    "script": "sync_playescape_db",
+    "cafe_id": "1416262413",
+    "started_at": "2026-11-28T10:27:03.708918+00:00",
+    "status": "smoke_pass",
+    "seconds": 51.302309
+  },
+  {
+    "script": "sync_public_extra_db",
+    "cafe_id": "official_exploria",
+    "started_at": "2026-11-28T10:27:08.686831+00:00",
+    "status": "smoke_pass",
+    "seconds": 7.391123
+  },
+  {
+    "script": "sync_public_extra_db",
+    "cafe_id": "official_plus",
+    "started_at": "2026-11-28T10:15:38.197146+00:00",
+    "status": "smoke_pass",
+    "seconds": 22.664171
+  },
+  {
+    "script": "sync_puzzlefactory_db",
+    "cafe_id": "2022859547",
+    "started_at": "2026-11-28T10:14:48.683378+00:00",
+    "status": "smoke_pass",
+    "seconds": 22.541039
+  },
+  {
+    "script": "sync_puzzlefactory_db",
+    "cafe_id": "315548029",
+    "started_at": "2026-11-28T10:15:04.405929+00:00",
+    "status": "smoke_pass",
+    "seconds": 24.336262
+  },
+  {
+    "script": "sync_rabbithole_db",
+    "cafe_id": "187287513",
+    "started_at": "2026-11-28T10:14:20.323193+00:00",
+    "status": "smoke_pass",
+    "seconds": 28.943493
+  },
+  {
+    "script": "sync_rememberesc_db",
+    "cafe_id": "475592733",
+    "started_at": "2026-11-28T10:14:19.730787+00:00",
+    "status": "error",
+    "seconds": 1.337702
+  },
+  {
+    "script": "sync_rememberesc_db",
+    "cafe_id": "49858990",
+    "started_at": "2026-11-28T10:14:27.605786+00:00",
+    "status": "error",
+    "seconds": 1.282162
+  },
+  {
+    "script": "sync_reserv_public_db",
+    "cafe_id": "1000900386",
+    "started_at": "2026-11-28T10:24:23.753627+00:00",
+    "status": "smoke_pass",
+    "seconds": 2.140369
+  },
+  {
+    "script": "sync_reserv_public_db",
+    "cafe_id": "138006966",
+    "started_at": "2026-11-28T10:25:37.110786+00:00",
+    "status": "smoke_pass",
+    "seconds": 2.805534
+  },
+  {
+    "script": "sync_reserv_public_db",
+    "cafe_id": "1393764461",
+    "started_at": "2026-11-28T10:25:07.669262+00:00",
+    "status": "smoke_pass",
+    "seconds": 2.244724
+  },
+  {
+    "script": "sync_reserv_public_db",
+    "cafe_id": "1542251042",
+    "started_at": "2026-11-28T10:26:41.981965+00:00",
+    "status": "smoke_pass",
+    "seconds": 1.897945
+  },
+  {
+    "script": "sync_reserv_public_db",
+    "cafe_id": "1637776603",
+    "started_at": "2026-11-28T10:27:08.480342+00:00",
+    "status": "smoke_pass",
+    "seconds": 1.74508
+  },
+  {
+    "script": "sync_reserv_public_db",
+    "cafe_id": "2012633570",
+    "started_at": "2026-11-28T10:27:13.475083+00:00",
+    "status": "smoke_pass",
+    "seconds": 2.602577
+  },
+  {
+    "script": "sync_reserv_public_db",
+    "cafe_id": "2016521022",
+    "started_at": "2026-11-28T10:15:42.588432+00:00",
+    "status": "smoke_pass",
+    "seconds": 3.239711
+  },
+  {
+    "script": "sync_reserv_public_db",
+    "cafe_id": "27329834",
+    "started_at": "2026-11-28T10:14:56.174118+00:00",
+    "status": "smoke_pass",
+    "seconds": 2.279054
+  },
+  {
+    "script": "sync_reserv_public_db",
+    "cafe_id": "690123759",
+    "started_at": "2026-11-28T10:15:46.878032+00:00",
+    "status": "smoke_pass",
+    "seconds": 2.219291
+  },
+  {
+    "script": "sync_reserv_public_db",
+    "cafe_id": "76631654",
+    "started_at": "2026-11-28T10:14:36.131416+00:00",
+    "status": "smoke_pass",
+    "seconds": 2.284271
+  },
+  {
+    "script": "sync_reserv_public_db",
+    "cafe_id": "767938268",
+    "started_at": "2026-11-28T10:14:30.585338+00:00",
+    "status": "smoke_pass",
+    "seconds": 2.455656
+  },
+  {
+    "script": "sync_reserv_public_db",
+    "cafe_id": "912842418",
+    "started_at": "2026-11-28T10:14:38.042944+00:00",
+    "status": "smoke_pass",
+    "seconds": 1.999492
+  },
+  {
+    "script": "sync_reserv_public_db",
+    "cafe_id": "929019886",
+    "started_at": "2026-11-28T10:26:41.349736+00:00",
+    "status": "smoke_pass",
+    "seconds": 1.853166
+  },
+  {
+    "script": "sync_roomescape_db",
+    "cafe_id": "273855007",
+    "started_at": "2026-11-28T10:25:51.873247+00:00",
+    "status": "smoke_pass",
+    "seconds": 47.723247
+  },
+  {
+    "script": "sync_roomlescape_db",
+    "cafe_id": "1735229345",
+    "started_at": "2026-11-28T10:25:20.968213+00:00",
+    "status": "needs_review",
+    "seconds": 2.195222
+  },
+  {
+    "script": "sync_roomlescape_db",
+    "cafe_id": "596589943",
+    "started_at": "2026-11-28T10:26:55.485470+00:00",
+    "status": "needs_review",
+    "seconds": 2.489903
+  },
+  {
+    "script": "sync_roomlescape_db",
+    "cafe_id": "782208965",
+    "started_at": "2026-11-28T10:27:19.826523+00:00",
+    "status": "needs_review",
+    "seconds": 2.173367
+  },
+  {
+    "script": "sync_seoulescaperoom_db",
+    "cafe_id": "1351400084",
+    "started_at": "2026-11-28T10:27:30.604158+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.700032
+  },
+  {
+    "script": "sync_seoulescaperoom_db",
+    "cafe_id": "310013350",
+    "started_at": "2026-11-28T10:16:00.010940+00:00",
+    "status": "smoke_pass",
+    "seconds": 15.928567
+  },
+  {
+    "script": "sync_seoulescaperoom_db",
+    "cafe_id": "427897815",
+    "started_at": "2026-11-28T10:15:13.440661+00:00",
+    "status": "smoke_pass",
+    "seconds": 14.107852
+  },
+  {
+    "script": "sync_seoulescaperoom_db",
+    "cafe_id": "892545149",
+    "started_at": "2026-11-28T10:16:04.245995+00:00",
+    "status": "smoke_pass",
+    "seconds": 20.88913
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "10098327",
+    "started_at": "2026-11-28T10:14:50.999499+00:00",
+    "status": "smoke_pass",
+    "seconds": 11.966238
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "1049164175",
+    "started_at": "2026-11-28T10:14:31.810848+00:00",
+    "status": "smoke_pass",
+    "seconds": 15.437319
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "1166453549",
+    "started_at": "2026-11-28T10:14:43.187024+00:00",
+    "status": "needs_review",
+    "seconds": 14.712159
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "1367009941",
+    "started_at": "2026-11-28T10:24:36.467468+00:00",
+    "status": "smoke_pass",
+    "seconds": 11.597564
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "1620988252",
+    "started_at": "2026-11-28T10:25:53.333225+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.354644
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "1888259527",
+    "started_at": "2026-11-28T10:25:29.711986+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.521797
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "1954089927",
+    "started_at": "2026-11-28T10:27:05.682388+00:00",
+    "status": "smoke_pass",
+    "seconds": 11.806422
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "2021007589",
+    "started_at": "2026-11-28T10:27:28.182625+00:00",
+    "status": "smoke_pass",
+    "seconds": 11.451872
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "2127065864",
+    "started_at": "2026-11-28T10:27:33.333651+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.318687
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "270131531",
+    "started_at": "2026-11-28T10:16:14.463951+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.122323
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "27583768",
+    "started_at": "2026-11-28T10:15:28.807846+00:00",
+    "status": "smoke_pass",
+    "seconds": 15.889321
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "399640253",
+    "started_at": "2026-11-28T10:16:42.567928+00:00",
+    "status": "smoke_pass",
+    "seconds": 16.811706
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "45777628",
+    "started_at": "2026-11-28T10:16:39.872032+00:00",
+    "status": "smoke_pass",
+    "seconds": 14.589631
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "462553617",
+    "started_at": "2026-11-28T10:17:16.604303+00:00",
+    "status": "smoke_pass",
+    "seconds": 12.55652
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "466116790",
+    "started_at": "2026-11-28T10:17:11.252675+00:00",
+    "status": "smoke_pass",
+    "seconds": 12.30534
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "472522287",
+    "started_at": "2026-11-28T10:26:43.093211+00:00",
+    "status": "smoke_pass",
+    "seconds": 18.416849
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "582885260",
+    "started_at": "2026-11-28T10:28:13.142434+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.189321
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "588118043",
+    "started_at": "2026-11-28T10:27:36.200081+00:00",
+    "status": "smoke_pass",
+    "seconds": 10.571805
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "716398207",
+    "started_at": "2026-11-28T10:28:54.392513+00:00",
+    "status": "smoke_pass",
+    "seconds": 11.880301
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "728789378",
+    "started_at": "2026-11-28T10:29:30.688146+00:00",
+    "status": "smoke_pass",
+    "seconds": 10.734785
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "743084847",
+    "started_at": "2026-11-28T10:29:26.001201+00:00",
+    "status": "smoke_pass",
+    "seconds": 12.751529
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "816654453",
+    "started_at": "2026-11-28T10:17:26.220851+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.120746
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "908334376",
+    "started_at": "2026-11-28T10:16:34.011024+00:00",
+    "status": "smoke_pass",
+    "seconds": 12.621043
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_105",
+    "started_at": "2026-11-28T10:18:21.097848+00:00",
+    "status": "smoke_pass",
+    "seconds": 12.64484
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_110",
+    "started_at": "2026-11-28T10:18:06.348125+00:00",
+    "status": "smoke_pass",
+    "seconds": 11.931514
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_111",
+    "started_at": "2026-11-28T10:17:46.021457+00:00",
+    "status": "smoke_pass",
+    "seconds": 16.41082
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_112",
+    "started_at": "2026-11-28T10:18:11.937133+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.167437
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_113",
+    "started_at": "2026-11-28T10:27:31.234247+00:00",
+    "status": "smoke_pass",
+    "seconds": 11.398608
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_114",
+    "started_at": "2026-11-28T10:29:08.657493+00:00",
+    "status": "smoke_pass",
+    "seconds": 18.249886
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_115",
+    "started_at": "2026-11-28T10:28:05.992948+00:00",
+    "status": "smoke_pass",
+    "seconds": 10.676695
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_116",
+    "started_at": "2026-11-28T10:29:38.620263+00:00",
+    "status": "smoke_pass",
+    "seconds": 11.615008
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_13",
+    "started_at": "2026-11-28T10:30:07.304219+00:00",
+    "status": "smoke_pass",
+    "seconds": 11.733721
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_41",
+    "started_at": "2026-11-28T10:30:23.212139+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.22645
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_44",
+    "started_at": "2026-11-28T10:18:25.165951+00:00",
+    "status": "smoke_pass",
+    "seconds": 12.594842
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_61",
+    "started_at": "2026-11-28T10:17:35.922793+00:00",
+    "status": "smoke_pass",
+    "seconds": 12.855
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_70",
+    "started_at": "2026-11-28T10:18:57.838218+00:00",
+    "status": "smoke_pass",
+    "seconds": 15.322358
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_79",
+    "started_at": "2026-11-28T10:18:47.923833+00:00",
+    "status": "smoke_pass",
+    "seconds": 11.878093
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_81",
+    "started_at": "2026-11-28T10:18:43.200999+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.030602
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_84",
+    "started_at": "2026-11-28T10:18:47.438702+00:00",
+    "status": "smoke_pass",
+    "seconds": 12.541991
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "official_sherlock_86",
+    "started_at": "2026-11-28T10:28:21.712765+00:00",
+    "status": "smoke_pass",
+    "seconds": 11.435589
+  },
+  {
+    "script": "sync_showroom404_db",
+    "cafe_id": "887263854",
+    "started_at": "2026-11-28T10:26:22.194997+00:00",
+    "status": "needs_review",
+    "seconds": 42.206709
+  },
+  {
+    "script": "sync_signescape_db",
+    "cafe_id": "1245109855",
+    "started_at": "2026-11-28T10:25:53.295521+00:00",
+    "status": "smoke_pass",
+    "seconds": 34.229808
+  },
+  {
+    "script": "sync_signescape_db",
+    "cafe_id": "2400000001",
+    "started_at": "2026-11-28T10:27:11.349599+00:00",
+    "status": "smoke_pass",
+    "seconds": 25.679713
+  },
+  {
+    "script": "sync_signescape_db",
+    "cafe_id": "570522076",
+    "started_at": "2026-11-28T10:27:48.915600+00:00",
+    "status": "smoke_pass",
+    "seconds": 33.533902
+  },
+  {
+    "script": "sync_signescape_db",
+    "cafe_id": "678802397",
+    "started_at": "2026-11-28T10:27:59.051627+00:00",
+    "status": "smoke_pass",
+    "seconds": 39.642832
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1045036053",
+    "started_at": "2026-11-28T10:16:30.304324+00:00",
+    "status": "smoke_pass",
+    "seconds": 23.440984
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1092766492",
+    "started_at": "2026-11-28T10:15:42.485211+00:00",
+    "status": "smoke_pass",
+    "seconds": 17.102248
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1121229740",
+    "started_at": "2026-11-28T10:16:56.058891+00:00",
+    "status": "smoke_pass",
+    "seconds": 32.303819
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1168819420",
+    "started_at": "2026-11-28T10:15:03.256607+00:00",
+    "status": "smoke_pass",
+    "seconds": 20.489043
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1213158520",
+    "started_at": "2026-11-28T10:14:46.711112+00:00",
+    "status": "smoke_pass",
+    "seconds": 20.380808
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1271584354",
+    "started_at": "2026-11-28T10:14:53.452249+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.877595
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1321479252",
+    "started_at": "2026-11-28T10:24:58.107831+00:00",
+    "status": "smoke_pass",
+    "seconds": 17.327241
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1387240933",
+    "started_at": "2026-11-28T10:26:54.146989+00:00",
+    "status": "smoke_pass",
+    "seconds": 22.582014
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1425246210",
+    "started_at": "2026-11-28T10:26:02.175508+00:00",
+    "status": "smoke_pass",
+    "seconds": 14.36663
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1521613397",
+    "started_at": "2026-11-28T10:27:28.576656+00:00",
+    "status": "smoke_pass",
+    "seconds": 19.331888
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1541961243",
+    "started_at": "2026-11-28T10:28:04.148162+00:00",
+    "status": "smoke_pass",
+    "seconds": 16.988505
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1554942559",
+    "started_at": "2026-11-28T10:28:01.580838+00:00",
+    "status": "smoke_pass",
+    "seconds": 18.428379
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1568417037",
+    "started_at": "2026-11-28T10:17:53.624206+00:00",
+    "status": "smoke_pass",
+    "seconds": 18.035416
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1591055284",
+    "started_at": "2026-11-28T10:17:01.514750+00:00",
+    "status": "smoke_pass",
+    "seconds": 20.331911
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1825220691",
+    "started_at": "2026-11-28T10:18:25.110916+00:00",
+    "status": "smoke_pass",
+    "seconds": 19.749118
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1875954710",
+    "started_at": "2026-11-28T10:17:08.418959+00:00",
+    "status": "smoke_pass",
+    "seconds": 43.919394
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "1958696909",
+    "started_at": "2026-11-28T10:17:18.207035+00:00",
+    "status": "smoke_pass",
+    "seconds": 14.419004
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "2055691742",
+    "started_at": "2026-11-28T10:17:26.035549+00:00",
+    "status": "smoke_pass",
+    "seconds": 32.444686
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "302959300",
+    "started_at": "2026-11-28T10:26:54.802177+00:00",
+    "status": "smoke_pass",
+    "seconds": 26.452035
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "348406652",
+    "started_at": "2026-11-28T10:28:40.652589+00:00",
+    "status": "needs_review",
+    "seconds": 18.553971
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "351145232",
+    "started_at": "2026-11-28T10:27:39.360141+00:00",
+    "status": "smoke_pass",
+    "seconds": 17.086902
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "444802506",
+    "started_at": "2026-11-28T10:29:08.892353+00:00",
+    "status": "smoke_pass",
+    "seconds": 18.685659
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "455356224",
+    "started_at": "2026-11-28T10:29:38.458946+00:00",
+    "status": "smoke_pass",
+    "seconds": 19.224238
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "458997744",
+    "started_at": "2026-11-28T10:29:47.157163+00:00",
+    "status": "smoke_pass",
+    "seconds": 20.50887
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "505122419",
+    "started_at": "2026-11-28T10:18:52.312995+00:00",
+    "status": "smoke_pass",
+    "seconds": 20.376009
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "636394528",
+    "started_at": "2026-11-28T10:18:03.372171+00:00",
+    "status": "smoke_pass",
+    "seconds": 20.471875
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "776353707",
+    "started_at": "2026-11-28T10:19:27.702377+00:00",
+    "status": "smoke_pass",
+    "seconds": 20.134329
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "892126854",
+    "started_at": "2026-11-28T10:18:13.631668+00:00",
+    "status": "smoke_pass",
+    "seconds": 20.260938
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "997136500",
+    "started_at": "2026-11-28T10:18:06.315680+00:00",
+    "status": "smoke_pass",
+    "seconds": 21.215006
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "official_dolo",
+    "started_at": "2026-11-28T10:18:13.532227+00:00",
+    "status": "smoke_pass",
+    "seconds": 17.241768
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "official_eroom8",
+    "started_at": "2026-11-28T10:27:53.687591+00:00",
+    "status": "smoke_pass",
+    "seconds": 18.067314
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "official_pointnine_1",
+    "started_at": "2026-11-28T10:29:39.499094+00:00",
+    "status": "smoke_pass",
+    "seconds": 17.896765
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "official_pointnine_5",
+    "started_at": "2026-11-28T10:28:26.263300+00:00",
+    "status": "smoke_pass",
+    "seconds": 25.344844
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "official_pointnine_6",
+    "started_at": "2026-11-28T10:30:02.365667+00:00",
+    "status": "smoke_pass",
+    "seconds": 15.676286
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "official_sslone_1",
+    "started_at": "2026-11-28T10:30:28.778331+00:00",
+    "status": "smoke_pass",
+    "seconds": 15.34012
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "official_sslone_2",
+    "started_at": "2026-11-28T10:30:42.189980+00:00",
+    "status": "smoke_pass",
+    "seconds": 26.36105
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "official_sslone_4",
+    "started_at": "2026-11-28T10:19:26.678549+00:00",
+    "status": "smoke_pass",
+    "seconds": 18.054824
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "official_sslone_5",
+    "started_at": "2026-11-28T10:18:35.877886+00:00",
+    "status": "smoke_pass",
+    "seconds": 22.552588
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "official_weyol",
+    "started_at": "2026-11-28T10:20:02.024705+00:00",
+    "status": "smoke_pass",
+    "seconds": 16.507926
+  },
+  {
+    "script": "sync_studioesc_db",
+    "cafe_id": "1908100709",
+    "started_at": "2026-11-28T10:15:15.686213+00:00",
+    "status": "smoke_pass",
+    "seconds": 20.884417
+  },
+  {
+    "script": "sync_teraspace_db",
+    "cafe_id": "759455993",
+    "started_at": "2026-11-28T10:15:00.717371+00:00",
+    "status": "smoke_pass",
+    "seconds": 9.731078
+  },
+  {
+    "script": "sync_theqescape_db",
+    "cafe_id": "1696389756",
+    "started_at": "2026-11-28T10:15:07.206970+00:00",
+    "status": "smoke_pass",
+    "seconds": 52.243825
+  },
+  {
+    "script": "sync_thetimeescape_db",
+    "cafe_id": "1233678979",
+    "started_at": "2026-11-28T10:25:02.198060+00:00",
+    "status": "needs_review",
+    "seconds": 52.374565
+  },
+  {
+    "script": "sync_trickescape_db",
+    "cafe_id": "27504980",
+    "started_at": "2026-11-28T10:27:14.026581+00:00",
+    "status": "smoke_pass",
+    "seconds": 15.835613
+  },
+  {
+    "script": "sync_ttescape_db",
+    "cafe_id": "327610610",
+    "started_at": "2026-11-28T10:26:26.051375+00:00",
+    "status": "smoke_pass",
+    "seconds": 10.585894
+  },
+  {
+    "script": "sync_wecent_db",
+    "cafe_id": "28201117",
+    "started_at": "2026-11-28T10:27:46.446403+00:00",
+    "status": "smoke_pass",
+    "seconds": 6.707298
+  },
+  {
+    "script": "sync_xcape_current_db",
+    "cafe_id": "official_xcape_gn",
+    "started_at": "2026-11-28T10:28:30.244882+00:00",
+    "status": "smoke_pass",
+    "seconds": 10.105301
+  },
+  {
+    "script": "sync_xcape_current_db",
+    "cafe_id": "official_xcape_nc",
+    "started_at": "2026-11-28T10:28:34.130082+00:00",
+    "status": "smoke_pass",
+    "seconds": 8.593709
+  },
+  {
+    "script": "sync_xcape_current_db",
+    "cafe_id": "official_xcape_sw",
+    "started_at": "2026-11-28T10:16:42.109589+00:00",
+    "status": "smoke_pass",
+    "seconds": 8.200516
+  },
+  {
+    "script": "sync_xcape_current_db",
+    "cafe_id": "official_xcape_xc",
+    "started_at": "2026-11-28T10:15:59.402720+00:00",
+    "status": "smoke_pass",
+    "seconds": 9.5403
+  },
+  {
+    "script": "sync_xcape_current_db",
+    "cafe_id": "official_xcape_xr",
+    "started_at": "2026-11-28T10:17:14.216650+00:00",
+    "status": "smoke_pass",
+    "seconds": 8.526204
+  },
+  {
+    "script": "sync_xdungeon_db",
+    "cafe_id": "1246652450",
+    "started_at": "2026-11-28T10:15:36.212232+00:00",
+    "status": "smoke_pass",
+    "seconds": 18.550937
+  },
+  {
+    "script": "sync_xdungeon_db",
+    "cafe_id": "1322241204",
+    "started_at": "2026-11-28T10:15:21.370026+00:00",
+    "status": "smoke_pass",
+    "seconds": 16.393737
+  },
+  {
+    "script": "sync_xdungeon_db",
+    "cafe_id": "1478483341",
+    "started_at": "2026-11-28T10:15:23.040541+00:00",
+    "status": "smoke_pass",
+    "seconds": 15.080059
+  },
+  {
+    "script": "sync_xdungeon_db",
+    "cafe_id": "1769092819",
+    "started_at": "2026-11-28T10:25:25.928697+00:00",
+    "status": "smoke_pass",
+    "seconds": 12.395999
+  },
+  {
+    "script": "sync_xdungeon_db",
+    "cafe_id": "1772808576",
+    "started_at": "2026-11-28T10:27:31.677368+00:00",
+    "status": "smoke_pass",
+    "seconds": 17.678838
+  },
+  {
+    "script": "sync_xdungeon_db",
+    "cafe_id": "2070160321",
+    "started_at": "2026-11-28T10:26:37.578829+00:00",
+    "status": "smoke_pass",
+    "seconds": 14.567569
+  },
+  {
+    "script": "sync_xdungeon_db",
+    "cafe_id": "27413263",
+    "started_at": "2026-11-28T10:28:00.880133+00:00",
+    "status": "smoke_pass",
+    "seconds": 15.818962
+  },
+  {
+    "script": "sync_xdungeon_db",
+    "cafe_id": "436025860",
+    "started_at": "2026-11-28T10:28:32.095601+00:00",
+    "status": "smoke_pass",
+    "seconds": 13.054035
+  },
+  {
+    "script": "sync_xdungeon_db",
+    "cafe_id": "629764977",
+    "started_at": "2026-11-28T10:28:52.954658+00:00",
+    "status": "smoke_pass",
+    "seconds": 20.016436
+  },
+  {
+    "script": "sync_xescape_db",
+    "cafe_id": "1654390566",
+    "started_at": "2026-11-28T10:17:04.747702+00:00",
+    "status": "needs_review",
+    "seconds": 11.811648
+  },
+  {
+    "script": "sync_xescape_db",
+    "cafe_id": "1772415237",
+    "started_at": "2026-11-28T10:16:13.185235+00:00",
+    "status": "needs_review",
+    "seconds": 11.654924
+  },
+  {
+    "script": "sync_zeroworld_current_db",
+    "cafe_id": "1345840219",
+    "started_at": "2026-11-28T10:17:36.800850+00:00",
+    "status": "smoke_pass",
+    "seconds": 32.48635
+  },
+  {
+    "script": "sync_zeroworld_current_db",
+    "cafe_id": "1732671994",
+    "started_at": "2026-11-28T10:15:48.488104+00:00",
+    "status": "smoke_pass",
+    "seconds": 28.719718
+  },
+  {
+    "script": "sync_zeroworld_current_db",
+    "cafe_id": "official_zeroworld_1",
+    "started_at": "2026-11-28T10:15:24.149909+00:00",
+    "status": "smoke_pass",
+    "seconds": 55.734987
+  },
+  {
+    "script": "sync_zeroworld_current_db",
+    "cafe_id": "official_zeroworld_2",
+    "started_at": "2026-11-28T10:15:54.330347+00:00",
+    "status": "smoke_pass",
+    "seconds": 19.649271
+  }
+]

@@ -1,7 +1,7 @@
 name: 전국 예약 시간표 Supabase 갱신
 on:
   schedule:
-    - cron: '7,37 * * * *'
+    - cron: '7,17,27,37,47,57 * * * *'
   workflow_dispatch:
     inputs:
       days:
