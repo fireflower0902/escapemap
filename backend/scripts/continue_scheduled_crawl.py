@@ -14,10 +14,10 @@ def timestamp(value):
     return dt.datetime.fromisoformat(value.replace('Z','+00:00'))
 
 def next_start(run,jobs,interval_seconds=600,allow_running=False):
-    allowed_status=('completed','in_progress') if allow_running else ('completed',)
+    allowed_status=('completed','in_progress','queued') if allow_running else ('completed',)
     if run.get('head_branch')!='main' or run.get('status') not in allowed_status or run.get('conclusion')=='cancelled':
         raise ValueError('완료된 main 수집만 후속 실행 가능')
-    if run.get('status')=='in_progress':
+    if run.get('status')!='completed':
         groups=[j for j in jobs if re.fullmatch(r'전국 수집 \d+',j.get('name',''))]
         health=[j for j in jobs if j.get('name')=='전국 수집 결과 집계']
         if len(groups)!=12 or not health or any(j.get('status')!='completed' for j in groups+health):

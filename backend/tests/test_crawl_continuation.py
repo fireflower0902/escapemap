@@ -56,8 +56,9 @@ def test_repository_cannot_redirect_token_to_another_host():
  with pytest.raises(ValueError):GitHub('owner/repo/../../../outside','secret')
 
 
-def test_inline_continuation_requires_all_collection_and_health_jobs_complete():
- run={**SOURCE,'status':'in_progress','conclusion':None}
+@pytest.mark.parametrize('status',['in_progress','queued'])
+def test_inline_continuation_requires_all_collection_and_health_jobs_complete(status):
+ run={**SOURCE,'status':status,'conclusion':None}
  jobs=[{'name':f'전국 수집 {i}','status':'completed','started_at':'2030-01-01T00:00:00Z'} for i in range(12)]
  jobs.append({'name':'전국 수집 결과 집계','status':'completed','started_at':'2030-01-01T00:09:00Z'})
  assert next_start(run,jobs,allow_running=True).minute==10
