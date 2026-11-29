@@ -29,6 +29,7 @@ jobs:
         working-directory: backend
     env:
       CRAWL_STORAGE: supabase
+      SUPABASE_POOL_MODE: transaction
       SUPABASE_DATABASE_URL: ${{ secrets.SUPABASE_DATABASE_URL }}
       TZ: Asia/Seoul
       CRAWL_SEOUL_ONLY: 'false'

@@ -39,12 +39,18 @@ async def publish(check,store,cid,days):
   return results
  finally:await conn.close(timeout=5)
 
+def storage_error_details(error):
+ text=str(error).lower()
+ capacity=any(key in text for key in ('maxclientsinsessionmode','max client connections','max clients','too many clients','remaining connection slots','pool_size'))
+ return {'type':type(error).__name__,'sqlstate':getattr(error,'sqlstate',None),'category':'pool_capacity' if capacity else 'unclassified_storage'}
+
 def worker(args):
  store=check_crawlers.MemoryStore()
  with patch.object(check_crawlers,'MemoryStore',return_value=store):check,log=check_crawlers.run_one(args.script,False,args.days,[args.cafe_id])
  try:
   asyncio.run(publish(check,store,args.cafe_id,args.days))
  except Exception as error:
+  check['storage_error']=storage_error_details(error)
   check['status']='error';check['error']='storage: '+type(error).__name__+' '+str(getattr(error,'constraint_name',''))
   try:asyncio.run(publish(check,None,args.cafe_id,args.days))
   except Exception:check.setdefault('issues',[]).append('수집 실패 상태의 DB 기록도 실패했습니다.')

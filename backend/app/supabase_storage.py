@@ -1,5 +1,6 @@
 """크롤링 데이터 전용 PostgreSQL 저장소. 기존 SQLite/Firebase 인증과 독립."""
-import hashlib,json,pathlib
+import hashlib,json,pathlib,os
+from urllib.parse import urlsplit,urlunsplit
 import asyncpg
 from app.config import settings
 
@@ -10,9 +11,18 @@ def tls_context():
     context.load_verify_locations(cafile=str(pathlib.Path(__file__).resolve().parents[1]/'data/supabase-ca.crt'))
     return context
 
+def connection_url(url, mode=None):
+    mode=os.environ.get('SUPABASE_POOL_MODE','session') if mode is None else mode
+    if mode=='session':return url
+    if mode!='transaction':raise ValueError('지원하지 않는 Supabase 풀 모드')
+    parsed=urlsplit(url)
+    if not parsed.hostname or not parsed.hostname.endswith('.pooler.supabase.com') or parsed.port not in (5432,6543):
+        raise ValueError('트랜잭션 모드에는 Supabase 공유 풀러 주소가 필요합니다')
+    return urlunsplit(parsed._replace(netloc=parsed.netloc.rsplit(':',1)[0]+':6543'))
+
 async def connect():
-    # Session pooler: 캐시된 prepared statement와 다른 세션의 충돌을 피한다.
-    return await asyncpg.connect(settings.supabase_database_url,ssl=tls_context(),timeout=20,command_timeout=45,statement_cache_size=0)
+    # Transaction mode shares server connections across short crawler transactions.
+    return await asyncpg.connect(connection_url(settings.supabase_database_url),ssl=tls_context(),timeout=20,command_timeout=45,statement_cache_size=0)
 
 async def migrate(conn):
     async with conn.transaction():
