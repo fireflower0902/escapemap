@@ -13,8 +13,8 @@ permissions:
   contents: read
   actions: write
 concurrency:
-  group: nationwide-crawl-continuation
-  cancel-in-progress: true
+  group: nationwide-crawl-continuation-${{ github.event.workflow_run.id || inputs.source_run_id }}
+  cancel-in-progress: false
 jobs:
   continue:
     if: >-

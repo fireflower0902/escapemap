@@ -35,6 +35,7 @@ class GitHub:
         request=urllib.request.Request(self.base+path,
             data=json.dumps(payload).encode() if payload is not None else None,
             headers={'Authorization':'Bearer '+self.token,'Accept':'application/vnd.github+json',
+                     'User-Agent':'bangpick-crawler-scheduler',
                      'X-GitHub-Api-Version':'2022-11-28','Content-Type':'application/json'},
             method='POST' if payload is not None else 'GET')
         with urllib.request.urlopen(request,timeout=25) as response:
@@ -46,7 +47,10 @@ def continue_run(client,run_id,now=lambda:dt.datetime.now(UTC),sleep=time.sleep)
     jobs=client.request('/actions/runs/'+str(run_id)+'/jobs?per_page=100')['jobs']
     due=next_start(source,jobs)
     wait=max(0,(due-now()).total_seconds())
-    while now()<due:sleep(min(30,(due-now()).total_seconds()))
+    while True:
+        remaining=(due-now()).total_seconds()
+        if remaining<=0:break
+        sleep(min(30,remaining))
     workflow=client.request('/actions/workflows/crawl.yml')
     runs=client.request('/actions/workflows/crawl.yml/runs?branch=main&per_page=20')['workflow_runs']
     reason=dispatch_decision(source,workflow,runs)
