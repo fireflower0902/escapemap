@@ -1,0 +1,15 @@
+{
+  "parent_run_id": 46265931627,
+  "child_run_id": 46266818830,
+  "parent_first_job_started_at": "2026-11-29T13:09:11Z",
+  "child_first_job_started_at": "2026-11-29T13:19:19Z",
+  "start_interval_seconds": 608,
+  "parent_health": {
+    "total": 342,
+    "published": 323,
+    "failed": 19,
+    "errors": [],
+    "checked_at": "2026-11-29T13:17:50.768422+00:00"
+  },
+  "tests_passed": 51
+}

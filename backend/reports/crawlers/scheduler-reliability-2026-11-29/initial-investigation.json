@@ -1,0 +1,21 @@
+{
+  "observed_at_utc": "2026-11-29T12:47:14.526309+00:00",
+  "latest_db_success_before_recovery_utc": "2026-11-29T08:08:08.452374+00:00",
+  "today_fresh_cafes_before_recovery": 0,
+  "last_scheduled_run": 46240496027,
+  "last_scheduled_published": 323,
+  "last_scheduled_total": 342,
+  "last_scheduled_system_errors": 0,
+  "ten_minute_config_committed_at_utc": "2026-11-29T00:52:34Z",
+  "default_branch": "main",
+  "workflow_state": "active",
+  "actions_enabled": true,
+  "public_github_incidents_reported": false,
+  "recovery_run_id": 46264118389,
+  "recovery_published": 324,
+  "recovery_failed": 18,
+  "recovery_system_errors": 0,
+  "first_continuation_run_id": 46264887756,
+  "first_automatic_collection_id": 46264948975,
+  "first_actual_start_gap_seconds": 605
+}
