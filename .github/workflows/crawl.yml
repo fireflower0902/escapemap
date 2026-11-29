@@ -74,3 +74,30 @@ jobs:
           name: scheduled-health
           path: backend/reports/scheduled-summary/
           retention-days: 7
+
+  continue:
+    name: 다음 전국 수집 예약
+    needs: [crawl, health]
+    if: ${{ always() && !cancelled() && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_RUN_ID: ${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Request next collection at the ten-minute boundary
+        working-directory: backend
+        run: python3 scripts/continue_scheduled_crawl.py --run-id "$SOURCE_RUN_ID" --allow-running-source
+      - name: Save scheduler decision
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: crawl-continuation
+          path: backend/reports/scheduler/
+          retention-days: 3

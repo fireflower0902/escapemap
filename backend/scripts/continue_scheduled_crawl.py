@@ -13,9 +13,15 @@ UTC=dt.timezone.utc
 def timestamp(value):
     return dt.datetime.fromisoformat(value.replace('Z','+00:00'))
 
-def next_start(run,jobs,interval_seconds=600):
-    if run.get('head_branch')!='main' or run.get('status')!='completed' or run.get('conclusion')=='cancelled':
+def next_start(run,jobs,interval_seconds=600,allow_running=False):
+    allowed_status=('completed','in_progress') if allow_running else ('completed',)
+    if run.get('head_branch')!='main' or run.get('status') not in allowed_status or run.get('conclusion')=='cancelled':
         raise ValueError('완료된 main 수집만 후속 실행 가능')
+    if run.get('status')=='in_progress':
+        groups=[j for j in jobs if re.fullmatch(r'전국 수집 \d+',j.get('name',''))]
+        health=[j for j in jobs if j.get('name')=='전국 수집 결과 집계']
+        if len(groups)!=12 or not health or any(j.get('status')!='completed' for j in groups+health):
+            raise ValueError('수집과 집계가 끝나기 전 후속 실행 금지')
     starts=[timestamp(j['started_at']) for j in jobs if j.get('started_at')]
     if not starts:raise ValueError('수집 시작 기록 누락')
     return min(starts)+dt.timedelta(seconds=interval_seconds)
@@ -42,10 +48,10 @@ class GitHub:
             body=response.read()
             return json.loads(body) if body else {}
 
-def continue_run(client,run_id,now=lambda:dt.datetime.now(UTC),sleep=time.sleep):
+def continue_run(client,run_id,now=lambda:dt.datetime.now(UTC),sleep=time.sleep,allow_running=False):
     source=client.request('/actions/runs/'+str(run_id))
     jobs=client.request('/actions/runs/'+str(run_id)+'/jobs?per_page=100')['jobs']
-    due=next_start(source,jobs)
+    due=next_start(source,jobs,allow_running=allow_running)
     wait=max(0,(due-now()).total_seconds())
     while True:
         remaining=(due-now()).total_seconds()
@@ -61,8 +67,8 @@ def continue_run(client,run_id,now=lambda:dt.datetime.now(UTC),sleep=time.sleep)
     return result
 
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--run-id',type=int,required=True);parser.add_argument('--output',type=Path,default=Path('reports/scheduler/continuation.json'));args=parser.parse_args()
-    result=continue_run(GitHub(os.environ['GITHUB_REPOSITORY'],os.environ['GH_TOKEN']),args.run_id)
+    parser=argparse.ArgumentParser();parser.add_argument('--run-id',type=int,required=True);parser.add_argument('--allow-running-source',action='store_true');parser.add_argument('--output',type=Path,default=Path('reports/scheduler/continuation.json'));args=parser.parse_args()
+    result=continue_run(GitHub(os.environ['GITHUB_REPOSITORY'],os.environ['GH_TOKEN']),args.run_id,allow_running=args.allow_running_source)
     args.output.parent.mkdir(parents=True,exist_ok=True);args.output.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(result,ensure_ascii=False))
     if os.environ.get('GITHUB_STEP_SUMMARY'):

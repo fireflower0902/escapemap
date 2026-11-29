@@ -1,8 +1,5 @@
 name: 전국 수집 후속 실행
 on:
-  workflow_run:
-    workflows: ['전국 예약 시간표 Supabase 갱신']
-    types: [completed]
   workflow_dispatch:
     inputs:
       source_run_id:
@@ -13,19 +10,16 @@ permissions:
   contents: read
   actions: write
 concurrency:
-  group: nationwide-crawl-continuation-${{ github.event.workflow_run.id || inputs.source_run_id }}
+  group: nationwide-crawl-continuation-${{ inputs.source_run_id }}
   cancel-in-progress: false
 jobs:
   continue:
-    if: >-
-      github.ref == 'refs/heads/main' &&
-      (github.event_name == 'workflow_dispatch' ||
-       (github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.conclusion != 'cancelled'))
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     env:
       GH_TOKEN: ${{ github.token }}
-      SOURCE_RUN_ID: ${{ github.event.workflow_run.id || inputs.source_run_id }}
+      SOURCE_RUN_ID: ${{ inputs.source_run_id }}
     steps:
       - uses: actions/checkout@v4
         with:

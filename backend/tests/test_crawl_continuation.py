@@ -54,3 +54,15 @@ def test_slow_collection_does_not_wait_an_extra_ten_minutes():
 
 def test_repository_cannot_redirect_token_to_another_host():
  with pytest.raises(ValueError):GitHub('owner/repo/../../../outside','secret')
+
+
+def test_inline_continuation_requires_all_collection_and_health_jobs_complete():
+ run={**SOURCE,'status':'in_progress','conclusion':None}
+ jobs=[{'name':f'전국 수집 {i}','status':'completed','started_at':'2030-01-01T00:00:00Z'} for i in range(12)]
+ jobs.append({'name':'전국 수집 결과 집계','status':'completed','started_at':'2030-01-01T00:09:00Z'})
+ assert next_start(run,jobs,allow_running=True).minute==10
+ for index in [0,12]:
+  modified=[dict(j) for j in jobs];modified[index]['status']='in_progress'
+  with pytest.raises(ValueError):next_start(run,modified,allow_running=True)
+ with pytest.raises(ValueError):next_start(run,jobs)
+ with pytest.raises(ValueError):next_start(run,jobs[1:],allow_running=True)
