@@ -1,0 +1,596 @@
+{
+  "reviewed_at": "2026-11-30",
+  "active_cafes": 388,
+  "scheduled": 342,
+  "reviewed": 44,
+  "newly_scheduled": 0,
+  "user_holds_excluded": [
+    "660859780",
+    "300855776"
+  ],
+  "results": [
+    {
+      "cafe_id": "1231888375",
+      "name": "리버스이스케이프",
+      "branch_name": "향남점",
+      "outcome": "source_api_unavailable",
+      "unblock_requirement": "공식 API 정상화 또는 새 공식 예약처",
+      "new_source_check": true,
+      "network": {
+        "status": 200,
+        "final_url": "http://reverseesc.com/",
+        "title": "리버스 이스케이프",
+        "booking_links": [
+          "http://reverseesc.com/reservation.html"
+        ]
+      },
+      "resolution": "공식 홈페이지200, 공통 예약완료 API 연결 종료 재현. 예약 상태 복구 확인 전 수집 불가"
+    },
+    {
+      "cafe_id": "1772504569",
+      "name": "리버스이스케이프",
+      "branch_name": "안산점",
+      "outcome": "source_api_unavailable",
+      "unblock_requirement": "공식 API 정상화 또는 새 공식 예약처",
+      "new_source_check": true,
+      "network": {
+        "status": 200,
+        "final_url": "http://reverseesc.com/",
+        "title": "리버스 이스케이프",
+        "booking_links": [
+          "http://reverseesc.com/reservation.html"
+        ]
+      },
+      "resolution": "공식 홈페이지200, 공통 예약완료 API 연결 종료 재현. 예약 상태 복구 확인 전 수집 불가"
+    },
+    {
+      "cafe_id": "27369058",
+      "name": "리얼이스케이프챌린지",
+      "branch_name": null,
+      "outcome": "provider_permission_required",
+      "unblock_requirement": "Bookeo/매장의 허용된 데이터 연동 또는 별도 공개 예약처",
+      "new_source_check": false,
+      "network": {},
+      "resolution": "기존 명시 제한·동의/허용 필요 근거 유지. 이번 추가 요청 없음"
+    },
+    {
+      "cafe_id": "680681357",
+      "name": "더코드",
+      "branch_name": "",
+      "outcome": "official_source_unconfirmed",
+      "unblock_requirement": "현행 공식 예약 URL 및 지점 일치 확인",
+      "new_source_check": true,
+      "network": {
+        "error_type": "ConnectionError"
+      },
+      "resolution": "기존 공식 도메인 연결 실패 재현. 현행 예약 원천 미확정, 폐업으로 단정하지 않음"
+    },
+    {
+      "cafe_id": "123477337",
+      "name": "파라박스",
+      "branch_name": null,
+      "outcome": "official_source_unconfirmed",
+      "unblock_requirement": "현행 공식 예약 URL 및 동일 지점 주소·테마 대조",
+      "new_source_check": true,
+      "network": {
+        "error_type": "ConnectionError"
+      },
+      "resolution": "기존 공식 도메인 연결 실패 재현. 현행 예약 원천 미확정, 폐업으로 단정하지 않음"
+    },
+    {
+      "cafe_id": "1254330051",
+      "name": "방탈출브이",
+      "branch_name": "공평점",
+      "outcome": "official_source_unconfirmed",
+      "unblock_requirement": "현행 공식 예약 URL 및 동일 지점 주소·테마 대조",
+      "new_source_check": true,
+      "network": {
+        "error_type": "ConnectionError"
+      },
+      "resolution": "기존 공식 도메인 연결 실패 재현. 현행 예약 원천 미확정, 폐업으로 단정하지 않음"
+    },
+    {
+      "cafe_id": "166623372",
+      "name": "언리미티드 이스케이프",
+      "branch_name": null,
+      "outcome": "official_source_unconfirmed",
+      "unblock_requirement": "현행 공식 예약 URL 및 동일 지점 주소·테마 대조",
+      "new_source_check": true,
+      "network": {
+        "error_type": "ConnectionError"
+      },
+      "resolution": "기존 공식 도메인 연결 실패 재현. 현행 예약 원천 미확정, 폐업으로 단정하지 않음"
+    },
+    {
+      "cafe_id": "1757443413",
+      "name": "코난방탈출",
+      "branch_name": "구로디지털단지역점",
+      "outcome": "official_source_unconfirmed",
+      "unblock_requirement": "현행 공식 예약 URL 및 동일 지점 주소·테마 대조",
+      "new_source_check": true,
+      "network": {
+        "error_type": "ConnectionError"
+      },
+      "resolution": "기존 공식 도메인 연결 실패 재현. 현행 예약 원천 미확정, 폐업으로 단정하지 않음"
+    },
+    {
+      "cafe_id": "2000674643",
+      "name": "위드방탈출카페",
+      "branch_name": null,
+      "outcome": "official_source_unconfirmed",
+      "unblock_requirement": "현행 공식 예약 URL 및 동일 지점 주소·테마 대조",
+      "new_source_check": true,
+      "network": {
+        "error_type": "ConnectionError"
+      },
+      "resolution": "기존 공식 도메인 연결 실패 재현. 현행 예약 원천 미확정, 폐업으로 단정하지 않음"
+    },
+    {
+      "cafe_id": "225341934",
+      "name": "라스트이스케이프",
+      "branch_name": "강남점",
+      "outcome": "official_source_unconfirmed",
+      "unblock_requirement": "현행 공식 예약 URL 및 동일 지점 주소·테마 대조",
+      "new_source_check": true,
+      "network": {
+        "error_type": "ConnectionError"
+      },
+      "resolution": "기존 공식 도메인 연결 실패 재현. 현행 예약 원천 미확정, 폐업으로 단정하지 않음"
+    },
+    {
+      "cafe_id": "255097329",
+      "name": "방탈출카페 일상탈출",
+      "branch_name": "안양일번가점",
+      "outcome": "official_booking_unconfirmed",
+      "unblock_requirement": "운영자 현행 예약 링크 및 상호 관계",
+      "new_source_check": true,
+      "network": {
+        "status": 200,
+        "final_url": "https://place.map.kakao.com/255097329",
+        "title": "방탈출카페 일상탈출 안양일번가점 | 카카오맵",
+        "booking_links": []
+      },
+      "resolution": "소개/지도/SPA 셸 응답만 확인. 검증 가능한 공개 시간표·공식 예약처 미확보"
+    },
+    {
+      "cafe_id": "280887856",
+      "name": "시크릿코드",
+      "branch_name": "홍대직영점",
+      "outcome": "official_source_unconfirmed",
+      "unblock_requirement": "현행 공식 예약 URL 및 동일 지점 주소·테마 대조",
+      "new_source_check": true,
+      "network": {
+        "error_type": "ConnectionError"
+      },
+      "resolution": "기존 공식 도메인 연결 실패 재현. 현행 예약 원천 미확정, 폐업으로 단정하지 않음"
+    },
+    {
+      "cafe_id": "442981346",
+      "name": "다락방",
+      "branch_name": "안양점",
+      "outcome": "official_source_unconfirmed",
+      "unblock_requirement": "현행 공식 예약 URL 및 동일 지점 주소·테마 대조",
+      "new_source_check": true,
+      "network": {
+        "error_type": "ConnectionError"
+      },
+      "resolution": "기존 공식 도메인 연결 실패 재현. 현행 예약 원천 미확정, 폐업으로 단정하지 않음"
+    },
+    {
+      "cafe_id": "79137052",
+      "name": "페르소나",
+      "branch_name": null,
+      "outcome": "official_booking_unconfirmed",
+      "unblock_requirement": "현행 공식 예약 링크",
+      "new_source_check": true,
+      "network": {
+        "status": 200,
+        "final_url": "https://place.map.kakao.com/79137052",
+        "title": "페르소나 | 카카오맵",
+        "booking_links": []
+      },
+      "resolution": "소개/지도/SPA 셸 응답만 확인. 검증 가능한 공개 시간표·공식 예약처 미확보"
+    },
+    {
+      "cafe_id": "858962026",
+      "name": "방탈출브이",
+      "branch_name": "삼덕점",
+      "outcome": "official_source_unconfirmed",
+      "unblock_requirement": "현행 공식 예약 URL 및 동일 지점 주소·테마 대조",
+      "new_source_check": true,
+      "network": {
+        "error_type": "ConnectionError"
+      },
+      "resolution": "기존 공식 도메인 연결 실패 재현. 현행 예약 원천 미확정, 폐업으로 단정하지 않음"
+    },
+    {
+      "cafe_id": "167846502",
+      "name": "큐브이스케이프",
+      "branch_name": "대전둔산점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "needs_review",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "1713311920",
+      "name": "제트방탈출카페",
+      "branch_name": "",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "needs_review",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "1857201893",
+      "name": "큐브이스케이프",
+      "branch_name": "천호점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "needs_review",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "203642029",
+      "name": "덤앤더머 방탈출카페",
+      "branch_name": "대학로점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "needs_review",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "2100000001",
+      "name": "큐브이스케이프",
+      "branch_name": "잠실점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "needs_review",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "2100000004",
+      "name": "큐브이스케이프",
+      "branch_name": "대구점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "needs_review",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "2138418097",
+      "name": "어메이즈드",
+      "branch_name": "3호점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "error",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "27522878",
+      "name": "큐브이스케이프",
+      "branch_name": "전주점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "needs_review",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "27564986",
+      "name": "큐브이스케이프",
+      "branch_name": "인천점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "needs_review",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "28574930",
+      "name": "덤앤더머 방탈출카페",
+      "branch_name": "서면점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "needs_review",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "4331171",
+      "name": "큐브이스케이프",
+      "branch_name": "수유점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "needs_review",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "official_secretgarden_10",
+      "name": "비밀의화원",
+      "branch_name": "광주점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "error",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "official_secretgarden_11",
+      "name": "비밀의화원",
+      "branch_name": "시네마틱 혜화점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "error",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "official_secretgarden_12",
+      "name": "비밀의화원",
+      "branch_name": "전주점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "error",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "official_secretgarden_3",
+      "name": "비밀의화원",
+      "branch_name": "서면점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "error",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "official_secretgarden_4",
+      "name": "비밀의화원",
+      "branch_name": "대학로점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "error",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "official_secretgarden_5",
+      "name": "비밀의화원",
+      "branch_name": "건대점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "error",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "official_secretgarden_6",
+      "name": "비밀의화원",
+      "branch_name": "동성로점",
+      "outcome": "implemented_runtime_deferred",
+      "unblock_requirement": "기존 구현 검토와 별도로 GitHub 접근 또는 공식 대체 예약처 해결 필요",
+      "new_source_check": false,
+      "network": {},
+      "new_github_check": true,
+      "github_status": "error",
+      "github_slots": 0,
+      "resolution": "GitHub 실행 제한 재현 — 정기 편입 보류 유지"
+    },
+    {
+      "cafe_id": "1394599334",
+      "name": "지니어스이스케이프",
+      "branch_name": "",
+      "outcome": "access_restricted",
+      "unblock_requirement": "매장 접근 허용 또는 다른 공식 공개 예약처",
+      "new_source_check": false,
+      "network": {},
+      "resolution": "기존 명시 제한·동의/허용 필요 근거 유지. 이번 추가 요청 없음"
+    },
+    {
+      "cafe_id": "1436082735",
+      "name": "미스터리담",
+      "branch_name": "",
+      "outcome": "login_required",
+      "unblock_requirement": "익명 공개 예약처 또는 허용된 연동",
+      "new_source_check": true,
+      "network": {
+        "status": 200,
+        "final_url": "https://booking.naver.com/booking/12/bizes/1575275",
+        "title": "네이버 예약",
+        "booking_links": []
+      },
+      "new_public_api_check": true,
+      "api_status": "needs_review",
+      "api_themes": 0,
+      "api_slots": 0,
+      "resolution": "익명 공개 API 시간표0. 로그인/비공개 경로 우회 없이 보류 유지"
+    },
+    {
+      "cafe_id": "1719351380",
+      "name": "필더블랭크",
+      "branch_name": "",
+      "outcome": "login_required_previous_evidence",
+      "unblock_requirement": "익명 공개 예약처 또는 허용된 연동",
+      "new_source_check": true,
+      "network": {
+        "status": 200,
+        "final_url": "https://booking.naver.com/booking/12/bizes/1548412",
+        "title": "네이버 예약",
+        "booking_links": []
+      },
+      "new_public_api_check": true,
+      "api_status": "needs_review",
+      "api_themes": 0,
+      "api_slots": 0,
+      "resolution": "익명 공개 API 시간표0. 로그인/비공개 경로 우회 없이 보류 유지"
+    },
+    {
+      "cafe_id": "1831030495",
+      "name": "체셔캣방탈출카페",
+      "branch_name": "",
+      "outcome": "login_required_previous_evidence",
+      "unblock_requirement": "익명 공개 예약처 또는 허용된 연동",
+      "new_source_check": true,
+      "network": {
+        "status": 200,
+        "final_url": "https://booking.naver.com/booking/12/bizes/601362",
+        "title": "네이버 예약",
+        "booking_links": []
+      },
+      "new_public_api_check": true,
+      "api_status": "needs_review",
+      "api_themes": 0,
+      "api_slots": 0,
+      "resolution": "익명 공개 API 시간표0. 로그인/비공개 경로 우회 없이 보류 유지"
+    },
+    {
+      "cafe_id": "212176813",
+      "name": "개꿀이스케이프",
+      "branch_name": null,
+      "outcome": "permission_required_previous_evidence",
+      "unblock_requirement": "매장/제공자 명시 허용",
+      "new_source_check": false,
+      "network": {},
+      "resolution": "기존 명시 제한·동의/허용 필요 근거 유지. 이번 추가 요청 없음"
+    },
+    {
+      "cafe_id": "27367643",
+      "name": "미스터리룸이스케이프",
+      "branch_name": "강남점",
+      "outcome": "certificate_connection_failed",
+      "unblock_requirement": "현행 도메인 정상 연결 및 날짜별 시간표",
+      "new_source_check": true,
+      "network": {
+        "error_type": "ConnectionError"
+      },
+      "resolution": "기존 공식 도메인 연결 실패 재현. 현행 예약 원천 미확정, 폐업으로 단정하지 않음"
+    },
+    {
+      "cafe_id": "461296797",
+      "name": "고한 시티써커스",
+      "branch_name": null,
+      "outcome": "consent_gated_previous_evidence",
+      "unblock_requirement": "개인정보 동의 없이 제공되는 시간표 또는 허용된 연동",
+      "new_source_check": false,
+      "network": {},
+      "resolution": "기존 명시 제한·동의/허용 필요 근거 유지. 이번 추가 요청 없음"
+    },
+    {
+      "cafe_id": "52252534",
+      "name": "키즈인더룸",
+      "branch_name": "평촌점",
+      "outcome": "new_booking_lead_login_required",
+      "unblock_requirement": "공식 매장 주소/상품 대조와 익명 공개 시간표",
+      "new_source_check": true,
+      "network": {
+        "status": 403,
+        "final_url": "https://kidsintheroom.com/",
+        "title": "접근 제한",
+        "booking_links": []
+      },
+      "resolution": "공식 사이트 접근 제한 재현. 신규 예약처 후보는 동일 지점 확인 미완료"
+    },
+    {
+      "cafe_id": "763904207",
+      "name": "월투월방탈출",
+      "branch_name": "",
+      "outcome": "login_required_previous_evidence",
+      "unblock_requirement": "익명 공개 예약처 또는 허용된 연동",
+      "new_source_check": true,
+      "network": {
+        "status": 200,
+        "final_url": "https://booking.naver.com/booking/12/bizes/570203",
+        "title": "네이버 예약",
+        "booking_links": []
+      },
+      "new_public_api_check": true,
+      "api_status": "needs_review",
+      "api_themes": 0,
+      "api_slots": 0,
+      "resolution": "익명 공개 API 시간표0. 로그인/비공개 경로 우회 없이 보류 유지"
+    },
+    {
+      "cafe_id": "888192913",
+      "name": "미션브레이크",
+      "branch_name": "CGV용산아이파크몰점",
+      "outcome": "access_restricted",
+      "unblock_requirement": "CGV의 허용된 공개 데이터 경로",
+      "new_source_check": false,
+      "network": {},
+      "resolution": "기존 명시 제한·동의/허용 필요 근거 유지. 이번 추가 요청 없음"
+    },
+    {
+      "cafe_id": "890251040",
+      "name": "제로월드",
+      "branch_name": "롯데월드점",
+      "outcome": "source_access_unverified",
+      "unblock_requirement": "공식 예매처에서 검증 가능한 공개 날짜·시간표",
+      "new_source_check": true,
+      "network": {
+        "error_type": "ConnectionError"
+      },
+      "resolution": "기존 공식 도메인 연결 실패 재현. 현행 예약 원천 미확정, 폐업으로 단정하지 않음"
+    }
+  ]
+}

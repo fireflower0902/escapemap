@@ -1,0 +1,39 @@
+[
+  {
+    "script": "sync_murderparker_db",
+    "status": "smoke_pass",
+    "themes_fetched": 3,
+    "slots": 157,
+    "dates": [
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "issues": [],
+    "log_errors": [],
+    "duration_seconds": 11.43,
+    "run_id": 46429427827
+  },
+  {
+    "script": "sync_mafiacafe_db",
+    "status": "smoke_pass",
+    "themes_fetched": 1,
+    "slots": 14,
+    "dates": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "issues": [],
+    "log_errors": [],
+    "duration_seconds": 2.91,
+    "run_id": 46429434101
+  }
+]

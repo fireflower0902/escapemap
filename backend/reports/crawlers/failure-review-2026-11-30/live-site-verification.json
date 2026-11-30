@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-11-30T13:34:34.446067+00:00",
+  "checks": [
+    {
+      "cafe_id": "348406652",
+      "date": "2026-12-01",
+      "http_status": 200,
+      "name": "다이아에그",
+      "branch_name": "미스테리인점",
+      "address": "부산 부산진구 중앙대로692번길 37",
+      "themes": 7,
+      "slots": 68,
+      "theme_names": [
+        "개연성",
+        "그래버(GRABBER)",
+        "노키즈존",
+        "무료한 하루(A Free Day)",
+        "우시마을",
+        "키키키키키(KEY X 5)",
+        "타임크루즈 (Time Cruise)"
+      ]
+    },
+    {
+      "cafe_id": "1030963843",
+      "date": "2026-12-05",
+      "http_status": 200,
+      "name": "마피아카페",
+      "branch_name": "강남1호점",
+      "address": "서울시 강남구 테헤란로1길 28-4, 지하2층",
+      "themes": 1,
+      "slots": 3,
+      "theme_names": [
+        "언데드마피아"
+      ]
+    }
+  ],
+  "browser_checks": {
+    "mysteryin_active_themes": 7,
+    "mysteryin_link_match": "개연성 / 미스테리인 / 2026-12-01 10:00",
+    "mafia_link_match": "언데드마피아 / 강남1호점 / 2026-12-05 14:00",
+    "reservation_submitted": false
+  }
+}
