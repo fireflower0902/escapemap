@@ -11,7 +11,7 @@ async def publish(check,store,cid,days):
  conn=await connect();when=datetime.datetime.fromisoformat(check['checked_at']);results=[]
  try:
   async with conn.transaction():
-   run=await conn.fetchval('INSERT INTO escape.crawl_runs(script,started_at,finished_at,status,metadata) VALUES($1,$2,now(),$3,$4::jsonb) RETURNING id',check['script'],when,check['status'],json.dumps({'requested_cafe_ids':[cid],'issues':check.get('issues',[])}))
+   run=await conn.fetchval('INSERT INTO escape.crawl_runs(script,started_at,finished_at,status,metadata) VALUES($1,$2,now(),$3,$4::jsonb) RETURNING id',check['script'],when,check['status'],json.dumps({'requested_cafe_ids':[cid],'issues':check.get('issues',[]),'source_failure':check.get('source_failure')}))
    if check['status']=='smoke_pass':
     # 정정한 기존 지점 이름/주소 보존. 수집된 테마 필드만 병합한다.
     await conn.execute('SELECT pg_advisory_xact_lock(hashtextextended($1,0))',cid+':metadata')

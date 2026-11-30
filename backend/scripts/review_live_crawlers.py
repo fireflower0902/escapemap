@@ -22,11 +22,14 @@ def main():
     def run(task):
         script, cid = task['script'], task['cafe_id']
         dest = args.output / cid
-        proc = subprocess.run([sys.executable, str(ROOT/'scripts/check_crawlers.py'), script,
-            '--cafe-id', cid, '--days', '6', '--timeout', '150', '--output', str(dest)],
-            cwd=ROOT, capture_output=True, text=True, timeout=180)
-        path = dest / (script+'.json')
-        result = json.loads(path.read_text()) if path.exists() else {'status': 'error', 'exit_code': proc.returncode}
+        try:
+            proc = subprocess.run([sys.executable, str(ROOT/'scripts/check_crawlers.py'), script,
+                '--cafe-id', cid, '--days', '6', '--timeout', '150', '--output', str(dest)],
+                cwd=ROOT, capture_output=True, text=True, timeout=180)
+            path = dest / (script+'.json')
+            result = json.loads(path.read_text()) if path.exists() else {'status': 'error', 'exit_code': proc.returncode}
+        except subprocess.TimeoutExpired:
+            result = {'status':'timeout', 'timeout_seconds':180}
         print(cid, script, result.get('status'), result.get('slots', 0), flush=True)
         return {**task, 'result': result}
     with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:

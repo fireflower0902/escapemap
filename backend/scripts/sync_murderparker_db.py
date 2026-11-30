@@ -187,8 +187,8 @@ def fetch_slots(jijem: str, target_date: date) -> list[dict]:
     body = body_str.encode("euc-kr")
     req = urllib.request.Request(SLOT_API_URL, data=body, headers=HEADERS)
     try:
-        with urllib.request.urlopen(req, timeout=15, context=_SSL_CTX) as resp:
-            html = resp.read().decode("euc-kr", errors="replace")
+        from app.crawl_http import read_public_calendar
+        html = read_public_calendar(req, timeout=15, context=_SSL_CTX).decode("euc-kr", errors="replace")
     except Exception as e:
         print(f"  [WARN] POST 실패 JIJEM={jijem} (date={date_str}): {e}")
         return []

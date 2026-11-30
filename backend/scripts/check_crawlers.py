@@ -187,6 +187,7 @@ def run_one(name, all_branches=False, days=0, cafe_ids=None):
     import requests
     import urllib.request
     http_calls = []
+    failed_requests = {}
     request_original = requests.sessions.Session.request
     open_original = urllib.request.OpenerDirector.open
 
@@ -196,9 +197,13 @@ def run_one(name, all_branches=False, days=0, cafe_ids=None):
         try:
             response = request_original(session, method, url, *args, **kwargs)
             call['status'] = response.status_code
+            from app.crawl_diagnostics import describe_response
+            describe_response(call, response.content, response.url)
             return response
         except Exception as exc:
             call['error'] = type(exc).__name__
+            if isinstance(getattr(exc, 'code', None), int):
+                call['status'] = exc.code
             raise
 
     def track_open(opener, request, *args, **kwargs):
@@ -206,35 +211,30 @@ def run_one(name, all_branches=False, days=0, cafe_ids=None):
         method = request.get_method() if isinstance(request, urllib.request.Request) else 'GET'
         call = {'method': method, 'host': urlsplit(url).netloc, 'path': urlsplit(url).path}
         http_calls.append(call)
+        request_key = (method, url, request.data if isinstance(request, urllib.request.Request) else None)
         try:
             response = open_original(opener, request, *args, **kwargs)
             call['status'] = response.status
-            final = urlsplit(response.geturl())
-            call['response_host'] = final.netloc
-            call['response_path'] = final.path
             original_read = response.read
             def observed_read(*read_args, **read_kwargs):
-                body = original_read(*read_args, **read_kwargs)
-                call['bytes_read'] = call.get('bytes_read', 0) + len(body)
-                if len(body) < 3000 and body.lstrip().startswith(b'<'):
-                    from bs4 import BeautifulSoup
-                    decoded = body.decode('utf-8', errors='replace')
-                    if '\ufffd' in decoded:
-                        decoded = body.decode('euc-kr', errors='replace')
-                    call['response_notice'] = BeautifulSoup(decoded, 'html.parser').get_text(' ', strip=True)[:240]
-                    notice = re.search(r'''alert\s*\(\s*["']([^"']+)''', decoded)
-                    if notice:
-                        call['response_notice'] = notice.group(1)[:240]
-                if 'response_title' not in call:
-                    from html import unescape
-                    title = re.search(rb'<title[^>]*>(.*?)</title>', body[:65536], re.I | re.S)
-                    if title:
-                        call['response_title'] = unescape(re.sub(r'\s+', ' ', title.group(1).decode('utf-8', errors='replace')).strip())[:160]
+                try:
+                    body = original_read(*read_args, **read_kwargs)
+                except Exception as exc:
+                    call['error'] = type(exc).__name__
+                    failed_requests.setdefault(request_key, []).append(call)
+                    raise
+                from app.crawl_diagnostics import describe_response
+                describe_response(call, body, response.geturl())
+                for failed in failed_requests.pop(request_key, []):
+                    failed['recovered'] = True
                 return body
             response.read = observed_read
             return response
         except Exception as exc:
             call['error'] = type(exc).__name__
+            if isinstance(getattr(exc, 'code', None), int):
+                call['status'] = exc.code
+            failed_requests.setdefault(request_key, []).append(call)
             raise
 
     with contextlib.redirect_stdout(output), contextlib.redirect_stderr(output), contextlib.ExitStack() as stack:
@@ -288,8 +288,11 @@ def run_one(name, all_branches=False, days=0, cafe_ids=None):
                             if re.search(r'\[ERROR\]|Traceback|\[WARN\]', line)][:20]
     result['status'] = ('error' if result.get('error') else 'needs_review'
                         if result['issues'] or result['log_errors'] or not result['slots']
-                        or any('error' in call or call.get('status', 200) >= 400 for call in http_calls)
+                        or any(not call.get('recovered') and ('error' in call or call.get('status', 200) >= 400 or call.get('source_problem')) for call in http_calls)
                         else 'smoke_pass')
+    if result['status'] != 'smoke_pass':
+        from app.crawl_diagnostics import diagnose_source
+        result['source_failure'] = diagnose_source(result)
     return result, log
 
 
