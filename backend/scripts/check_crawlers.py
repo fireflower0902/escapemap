@@ -216,6 +216,15 @@ def run_one(name, all_branches=False, days=0, cafe_ids=None):
             def observed_read(*read_args, **read_kwargs):
                 body = original_read(*read_args, **read_kwargs)
                 call['bytes_read'] = call.get('bytes_read', 0) + len(body)
+                if len(body) < 3000 and body.lstrip().startswith(b'<'):
+                    from bs4 import BeautifulSoup
+                    decoded = body.decode('utf-8', errors='replace')
+                    if '\ufffd' in decoded:
+                        decoded = body.decode('euc-kr', errors='replace')
+                    call['response_notice'] = BeautifulSoup(decoded, 'html.parser').get_text(' ', strip=True)[:240]
+                    notice = re.search(r'''alert\s*\(\s*["']([^"']+)''', decoded)
+                    if notice:
+                        call['response_notice'] = notice.group(1)[:240]
                 if 'response_title' not in call:
                     from html import unescape
                     title = re.search(rb'<title[^>]*>(.*?)</title>', body[:65536], re.I | re.S)

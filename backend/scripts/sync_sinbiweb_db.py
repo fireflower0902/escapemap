@@ -252,7 +252,9 @@ SITES: list[dict] = [
         "address":     "부산 부산진구 중앙대로692번길 37",
         "area":        "busan",
         "base_url":    "https://mysterytown.co.kr",
-        "s_zizum":     None,
+        "s_zizum":     2,
+        "layout_variant": "mysterytown",
+        "calendar_branch_name": "미스테리인",
         "use_ssl":     True,
         "need_session": True,
     },
@@ -566,6 +568,8 @@ def _reserve_url(site: dict, target_date: date) -> str:
     subpath = site.get("rev_subpath", "layout/res")
     base = site["base_url"] + f"/{subpath}/home.php"
     date_str = target_date.strftime("%Y-%m-%d")
+    if site.get('layout_variant') == 'mysterytown':
+        return f"{base}?go=rev.main&s_type=A&s_zizum={site['s_zizum']}&rev_days={date_str}"
     params = f"go=rev.make&rev_days={date_str}"
     if site["s_zizum"] is not None:
         params = f"go=rev.make&s_zizum={site['s_zizum']}&rev_days={date_str}"
@@ -605,6 +609,9 @@ def _parse_page(html: str, site: dict, target_date: date) -> list[dict]:
     """
     반환: [{"theme_name", "poster_url", "slots": [{"time", "status", "booking_url"}]}]
     """
+    if site.get('layout_variant') == 'mysterytown':
+        from app.mysterytown_reservation import parse_calendar
+        return parse_calendar(html, site, target_date, _reserve_url(site, target_date))
     soup = BeautifulSoup(html, "html.parser")
     if site.get('layout_variant') == 'doom':
         calendar = soup.select_one('input[name="rev_days"]')
