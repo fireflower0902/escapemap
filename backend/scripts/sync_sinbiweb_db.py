@@ -255,6 +255,7 @@ SITES: list[dict] = [
         "s_zizum":     2,
         "layout_variant": "mysterytown",
         "calendar_branch_name": "미스테리인",
+        "authoritative_theme_catalog": True,
         "use_ssl":     True,
         "need_session": True,
     },

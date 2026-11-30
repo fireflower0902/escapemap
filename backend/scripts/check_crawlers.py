@@ -265,6 +265,9 @@ def run_one(name, all_branches=False, days=0, cafe_ids=None):
                         setattr(module, key, {first: value[first]})
                         selected[key] = [str(first)]
             result['selected'] = selected
+            sites = getattr(module, 'SITES', [])
+            if cafe_ids and len(sites) == 1 and sites[0].get('authoritative_theme_catalog'):
+                result['authoritative_theme_catalog'] = True
             params = inspect.signature(module.main).parameters
             kwargs = {}
             if 'days' in params:

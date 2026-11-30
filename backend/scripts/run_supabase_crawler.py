@@ -18,11 +18,14 @@ async def publish(check,store,cid,days):
     existing=await conn.fetchrow("SELECT metadata->>'crawler_details_refreshed_on' AS refreshed_day FROM escape.cafes WHERE id=$1",cid)
     cafes=[] if existing else [dict(store.data['cafes'][cid],id=cid)]
     themes=[dict(store.data['themes'][tid],id=tid) for col,tid in set(store.writes) if col=='themes']
+    observed_theme_ids=[t['id'] for t in themes]
     refresh_details=not existing or existing['refreshed_day']!=when.date().isoformat()
     if not refresh_details and themes:
      known=await conn.fetch('SELECT id FROM escape.themes WHERE id=ANY($1::text[])',[t['id'] for t in themes])
      known_ids={r['id'] for r in known};themes=[t for t in themes if t['id'] not in known_ids]
     if cafes or themes:await import_metadata(conn,cafes,themes)
+    if check.get('authoritative_theme_catalog') and observed_theme_ids:
+     await conn.execute('UPDATE escape.themes SET is_active=(id=ANY($2::text[])) WHERE cafe_id=$1 AND is_active IS DISTINCT FROM (id=ANY($2::text[]))',cid,observed_theme_ids)
     if refresh_details:
      await conn.execute("UPDATE escape.cafes SET metadata=metadata||jsonb_build_object('crawler_details_refreshed_on',$2::text) WHERE id=$1",cid,when.date().isoformat())
     check['metadata_refresh']='daily' if refresh_details else 'new_themes_only'
