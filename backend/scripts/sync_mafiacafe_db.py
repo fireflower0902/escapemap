@@ -57,14 +57,14 @@ BRANCHES = [
         "cafe_id":      "1030963843",
         "location_id":  2,
         "branch_name":  "강남1호점",
-        "address":      "서울시 강남구 강남대로 96길 19, 4층",
+        "address":      "서울시 강남구 테헤란로1길 28-4, 지하2층",
         "area":         "gangnam",
     },
     {
         "cafe_id":      "1443757324",
         "location_id":  3,
         "branch_name":  "대구동성로점",
-        "address":      "대구 중구 동성로1길 29-40, 3층",
+        "address":      "대구 중구 동성로5길 20, 3층",
         "area":         "daegu",
     },
 ]

@@ -165,6 +165,19 @@ def months_for_range(start, days):
     return (end.year - start.year) * 12 + end.month - start.month + 1
 
 
+def limit_schedule_range(store, start, days):
+    from datetime import timedelta
+    end = start + timedelta(days=days)
+    schedules = store.data.get('schedules', {})
+    for key in list(schedules):
+        try:
+            day = datetime.strptime(key, '%Y-%m-%d').date()
+        except (ValueError, TypeError):
+            continue  # Keep malformed dates visible to validation.
+        if not start <= day <= end:
+            del schedules[key]
+
+
 def run_one(name, all_branches=False, days=0, cafe_ids=None):
     os.environ['TZ'] = 'Asia/Seoul'
     os.environ['CRAWL_SEOUL_ONLY'] = 'false'
@@ -280,6 +293,8 @@ def run_one(name, all_branches=False, days=0, cafe_ids=None):
             if 'bids' in params:
                 kwargs['bids'] = list(module.SHOP_MAP)
             module.main(**kwargs)
+            if 'months' in params:
+                limit_schedule_range(store, today, days)
         except Exception as exc:
             result['error'] = f'{type(exc).__name__}: {exc}'
             traceback.print_exc()

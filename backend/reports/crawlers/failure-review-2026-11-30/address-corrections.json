@@ -1,0 +1,20 @@
+{
+  "source": "https://api.realmafia.kr/web/locations",
+  "verified_at": "2026-11-30",
+  "changes": [
+    {
+      "id": "1030963843",
+      "name": "마피아카페",
+      "branch_name": "강남1호점",
+      "old_address": "서울시 강남구 강남대로 96길 19, 4층",
+      "new_address": "서울시 강남구 테헤란로1길 28-4, 지하2층"
+    },
+    {
+      "id": "1443757324",
+      "name": "마피아카페",
+      "branch_name": "대구동성로점",
+      "old_address": "대구 중구 동성로1길 29-40, 3층",
+      "new_address": "대구 중구 동성로5길 20, 3층"
+    }
+  ]
+}
