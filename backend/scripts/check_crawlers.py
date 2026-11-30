@@ -159,6 +159,12 @@ def validate_store(store):
     }
 
 
+def months_for_range(start, days):
+    from datetime import timedelta
+    end = start + timedelta(days=days)
+    return (end.year - start.year) * 12 + end.month - start.month + 1
+
+
 def run_one(name, all_branches=False, days=0, cafe_ids=None):
     os.environ['TZ'] = 'Asia/Seoul'
     os.environ['CRAWL_SEOUL_ONLY'] = 'false'
@@ -203,6 +209,20 @@ def run_one(name, all_branches=False, days=0, cafe_ids=None):
         try:
             response = open_original(opener, request, *args, **kwargs)
             call['status'] = response.status
+            final = urlsplit(response.geturl())
+            call['response_host'] = final.netloc
+            call['response_path'] = final.path
+            original_read = response.read
+            def observed_read(*read_args, **read_kwargs):
+                body = original_read(*read_args, **read_kwargs)
+                call['bytes_read'] = call.get('bytes_read', 0) + len(body)
+                if 'response_title' not in call:
+                    from html import unescape
+                    title = re.search(rb'<title[^>]*>(.*?)</title>', body[:65536], re.I | re.S)
+                    if title:
+                        call['response_title'] = unescape(re.sub(r'\s+', ' ', title.group(1).decode('utf-8', errors='replace')).strip())[:160]
+                return body
+            response.read = observed_read
             return response
         except Exception as exc:
             call['error'] = type(exc).__name__
@@ -241,8 +261,10 @@ def run_one(name, all_branches=False, days=0, cafe_ids=None):
             if 'days' in params:
                 kwargs['days'] = days
             if 'months' in params:
-                kwargs['months'] = 1
-                result['scope'] += '; monthly API returns current month'
+                # Include every month touched by the requested service-day range.
+                today = datetime.now(ZoneInfo('Asia/Seoul')).date()
+                kwargs['months'] = months_for_range(today, days)
+                result['scope'] += '; monthly API covers requested range'
             if 'bids' in params:
                 kwargs['bids'] = list(module.SHOP_MAP)
             module.main(**kwargs)

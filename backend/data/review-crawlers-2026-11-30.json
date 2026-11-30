@@ -1,0 +1,162 @@
+[
+  {
+    "script": "sync_amazed_db",
+    "cafe_id": "2138418097"
+  },
+  {
+    "script": "sync_ccescapezone_db",
+    "cafe_id": "230738333"
+  },
+  {
+    "script": "sync_cubeescape_db",
+    "cafe_id": "167846502"
+  },
+  {
+    "script": "sync_cubeescape_db",
+    "cafe_id": "1857201893"
+  },
+  {
+    "script": "sync_cubeescape_db",
+    "cafe_id": "2100000001"
+  },
+  {
+    "script": "sync_cubeescape_db",
+    "cafe_id": "2100000004"
+  },
+  {
+    "script": "sync_cubeescape_db",
+    "cafe_id": "27522878"
+  },
+  {
+    "script": "sync_cubeescape_db",
+    "cafe_id": "27564986"
+  },
+  {
+    "script": "sync_cubeescape_db",
+    "cafe_id": "4331171"
+  },
+  {
+    "script": "sync_deepthinker_db",
+    "cafe_id": "1442041275"
+  },
+  {
+    "script": "sync_dumbndumber_db",
+    "cafe_id": "203642029"
+  },
+  {
+    "script": "sync_dumbndumber_db",
+    "cafe_id": "28574930"
+  },
+  {
+    "script": "sync_escapehouse_db",
+    "cafe_id": "340303350"
+  },
+  {
+    "script": "sync_escapers_db",
+    "cafe_id": "969459474"
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "1266197087"
+  },
+  {
+    "script": "sync_escbangtalul_db",
+    "cafe_id": "1314964065"
+  },
+  {
+    "script": "sync_escbangtalul_db",
+    "cafe_id": "2024880532"
+  },
+  {
+    "script": "sync_escbangtalul_db",
+    "cafe_id": "27559974"
+  },
+  {
+    "script": "sync_mafiacafe_db",
+    "cafe_id": "1030963843"
+  },
+  {
+    "script": "sync_murderparker_db",
+    "cafe_id": "1862264503"
+  },
+  {
+    "script": "sync_rememberesc_db",
+    "cafe_id": "475592733"
+  },
+  {
+    "script": "sync_rememberesc_db",
+    "cafe_id": "49858990"
+  },
+  {
+    "script": "sync_roomlescape_db",
+    "cafe_id": "1735229345"
+  },
+  {
+    "script": "sync_roomlescape_db",
+    "cafe_id": "596589943"
+  },
+  {
+    "script": "sync_roomlescape_db",
+    "cafe_id": "782208965"
+  },
+  {
+    "script": "sync_secretgarden_db",
+    "cafe_id": "official_secretgarden_10"
+  },
+  {
+    "script": "sync_secretgarden_db",
+    "cafe_id": "official_secretgarden_11"
+  },
+  {
+    "script": "sync_secretgarden_db",
+    "cafe_id": "official_secretgarden_12"
+  },
+  {
+    "script": "sync_secretgarden_db",
+    "cafe_id": "official_secretgarden_3"
+  },
+  {
+    "script": "sync_secretgarden_db",
+    "cafe_id": "official_secretgarden_4"
+  },
+  {
+    "script": "sync_secretgarden_db",
+    "cafe_id": "official_secretgarden_5"
+  },
+  {
+    "script": "sync_secretgarden_db",
+    "cafe_id": "official_secretgarden_6"
+  },
+  {
+    "script": "sync_sherlock_db",
+    "cafe_id": "1166453549"
+  },
+  {
+    "script": "sync_showroom404_db",
+    "cafe_id": "887263854"
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "348406652"
+  },
+  {
+    "script": "sync_thetimeescape_db",
+    "cafe_id": "1233678979"
+  },
+  {
+    "script": "sync_ttescape_db",
+    "cafe_id": "327610610"
+  },
+  {
+    "script": "sync_xescape_db",
+    "cafe_id": "1654390566"
+  },
+  {
+    "script": "sync_xescape_db",
+    "cafe_id": "1772415237"
+  },
+  {
+    "script": "sync_zescape_db",
+    "cafe_id": "1713311920"
+  }
+]
