@@ -531,11 +531,11 @@ SITES: list[dict] = [
      'use_ssl': True,
      'need_session': False},
 
-{'cafe_id': 'official_goldenkey_5', 'cafe_name': '황금열쇠', 'branch_name': '강남 타임스퀘어점', 'address': '서울특별시 강남구 강남대로98길 25 스타에비뉴 2층', 'area': 'gangnam', 'base_url': 'http://xn--jj0b998aq3cptw.com', 's_zizum': 5, 'use_ssl': False, 'need_session': False},
-{'cafe_id': 'official_goldenkey_6', 'cafe_name': '황금열쇠', 'branch_name': '강남 플라워로드점', 'address': '서울특별시 강남구 봉은사로18길 76 스타팰리스 4층', 'area': 'gangnam', 'base_url': 'http://xn--jj0b998aq3cptw.com', 's_zizum': 6, 'use_ssl': False, 'need_session': False},
-{'cafe_id': 'official_goldenkey_11', 'cafe_name': '황금열쇠', 'branch_name': '대구동성로2호점(더킹)', 'address': '대구광역시 중구 동성로6길 36 짱오락실 4층', 'area': 'daegu', 'base_url': 'http://xn--jj0b998aq3cptw.com', 's_zizum': 11, 'use_ssl': False, 'need_session': False},
-{'cafe_id': 'official_goldenkey_12', 'cafe_name': '황금열쇠', 'branch_name': '아케이드 천안점', 'address': '충청남도 천안시 동남구 먹거리11길 36 2층', 'area': 'chungnam', 'base_url': 'http://xn--jj0b998aq3cptw.com', 's_zizum': 12, 'use_ssl': False, 'need_session': False},
-{'cafe_id': 'official_sowoojoo_1', 'cafe_name': '소우주', 'branch_name': '본점', 'address': '경기도 수원시 팔달구 권광로187번길 26 3층', 'area': 'gyeonggi', 'base_url': 'http://sowoojoo-escape.com', 's_zizum': None, 'use_ssl': False, 'need_session': False},
+{'cafe_id': 'official_goldenkey_5', 'cafe_name': '황금열쇠', 'branch_name': '강남 타임스퀘어점', 'address': '서울특별시 강남구 강남대로98길 25 스타에비뉴 2층', 'area': 'gangnam', 'base_url': 'http://xn--jj0b998aq3cptw.com', 's_zizum': 5, 'use_ssl': False, 'need_session': False, 'verify_calendar': True},
+{'cafe_id': 'official_goldenkey_6', 'cafe_name': '황금열쇠', 'branch_name': '강남 플라워로드점', 'address': '서울특별시 강남구 봉은사로18길 76 스타팰리스 4층', 'area': 'gangnam', 'base_url': 'http://xn--jj0b998aq3cptw.com', 's_zizum': 6, 'use_ssl': False, 'need_session': False, 'verify_calendar': True},
+{'cafe_id': 'official_goldenkey_11', 'cafe_name': '황금열쇠', 'branch_name': '대구동성로2호점(더킹)', 'address': '대구광역시 중구 동성로6길 36 짱오락실 4층', 'area': 'daegu', 'base_url': 'http://xn--jj0b998aq3cptw.com', 's_zizum': 11, 'use_ssl': False, 'need_session': False, 'verify_calendar': True},
+{'cafe_id': 'official_goldenkey_12', 'cafe_name': '황금열쇠', 'branch_name': '아케이드 천안점', 'address': '충청남도 천안시 동남구 먹거리11길 36 2층', 'area': 'chungnam', 'base_url': 'http://xn--jj0b998aq3cptw.com', 's_zizum': 12, 'use_ssl': False, 'need_session': False, 'verify_calendar': True},
+{'cafe_id': 'official_sowoojoo_1', 'cafe_name': '소우주', 'branch_name': '본점', 'address': '경기도 수원시 팔달구 권광로187번길 26 3층', 'area': 'gyeonggi', 'base_url': 'http://sowoojoo-escape.com', 's_zizum': None, 'use_ssl': False, 'need_session': False, 'verify_calendar': True},
 ]
 
 # Officially verified branches, 2026-12-01.
@@ -622,6 +622,14 @@ def _parse_page(html: str, site: dict, target_date: date) -> list[dict]:
         from app.mysterytown_reservation import parse_calendar
         return parse_calendar(html, site, target_date, _reserve_url(site, target_date))
     soup = BeautifulSoup(html, "html.parser")
+    if site.get('verify_calendar'):
+        calendar = soup.select_one('input[name="rev_days"]')
+        if calendar is None or calendar.get('value') != target_date.isoformat():
+            raise ValueError('공식 예약 응답 날짜 불일치')
+        if site.get('s_zizum') is not None:
+            selected = soup.select_one('select[name="s_zizum"] option[selected]')
+            if selected is None or selected.get('value') != str(site['s_zizum']):
+                raise ValueError('공식 예약 응답 지점 불일치')
     if site.get('layout_variant') == 'doom':
         calendar = soup.select_one('input[name="rev_days"]')
         selected = soup.select_one('select option[selected]')

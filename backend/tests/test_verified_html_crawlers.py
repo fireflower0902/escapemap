@@ -24,3 +24,18 @@ def test_static_catalog_includes_new_non_numeric_branch_ids():
  root=Path(__file__).resolve().parents[1]
  assert 'official_keyescape_25' in catalog_entry(root/'scripts/sync_keyescape_db.py')['cafe_ids']
  assert 'official_goldenkey_5' in catalog_entry(root/'scripts/sync_sinbiweb_db.py')['cafe_ids']
+
+
+def test_escapers_uses_visible_catalog_and_canonical_names():
+ from scripts.sync_escapers_new_db import canonical_response
+ result=canonical_response({'data':[{'PK':1,'title':'인생낚시'},{'PK':2,'title':'테라포밍마스'}],'times':{'1':[{'time':'13:00:00'}],'2':[{'time':'14:00:00'}]}},2)
+ assert result['data']==[{'PK':1,'title':'Fisherman'}]
+ assert list(result['times'])==['1']
+
+
+def test_new_sinbiweb_branches_reject_wrong_dates_and_branches():
+ from datetime import date
+ from scripts.sync_sinbiweb_db import _parse_page
+ site={'verify_calendar':True,'s_zizum':5}
+ for body in ['<input name="rev_days" value="2026-12-03">','<input name="rev_days" value="2026-12-02"><select name="s_zizum"><option selected value="6">wrong branch</option></select>']:
+  with pytest.raises(ValueError):_parse_page(body,site,date(2026,12,2))
