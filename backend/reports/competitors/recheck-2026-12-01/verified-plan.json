@@ -1,0 +1,782 @@
+{
+  "verified_at": "2026-12-01",
+  "source_scope": "2026-11-14/15 경쟁사 스냅샷을 현행 공식 출처와 대조. 정기 수집 추가 아님.",
+  "cafes": [
+    {
+      "id": "official_goldenkey_5",
+      "name": "황금열쇠",
+      "branch_name": "강남 타임스퀘어점",
+      "address": "서울특별시 강남구 강남대로98길 25 스타에비뉴 2층",
+      "area": "gangnam",
+      "website_url": "http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=5",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=location",
+        "http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=5"
+      ],
+      "aliases": [
+        "황금열쇠 강남점 (타임스퀘어)"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "NOMON : THE ORDEAL",
+          "poster_url": "http://xn--jj0b998aq3cptw.com/file/theme/4_a.jpg"
+        },
+        {
+          "name": "섬 : 잊혀진 이야기",
+          "poster_url": "http://xn--jj0b998aq3cptw.com/file/theme/27_a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "official_goldenkey_6",
+      "name": "황금열쇠",
+      "branch_name": "강남 플라워로드점",
+      "address": "서울특별시 강남구 봉은사로18길 76 스타팰리스 4층",
+      "area": "gangnam",
+      "website_url": "http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=6",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=location",
+        "http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=6"
+      ],
+      "aliases": [
+        "황금열쇠 강남점 (플라워로드)"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "BACK화점",
+          "poster_url": "http://xn--jj0b998aq3cptw.com/file/theme/6_a.jpg"
+        },
+        {
+          "name": "ANOTHER",
+          "poster_url": "http://xn--jj0b998aq3cptw.com/file/theme/20_a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "official_goldenkey_11",
+      "name": "황금열쇠",
+      "branch_name": "대구동성로2호점(더킹)",
+      "address": "대구광역시 중구 동성로6길 36 짱오락실 4층",
+      "area": "daegu",
+      "website_url": "http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=11",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=location",
+        "http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=11"
+      ],
+      "aliases": [
+        "황금열쇠 대구동성로2호점(더킹)"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "BAD ROB BAD",
+          "poster_url": "http://xn--jj0b998aq3cptw.com/file/theme/26_a.jpg"
+        },
+        {
+          "name": "2Ways",
+          "poster_url": "http://xn--jj0b998aq3cptw.com/file/theme/28_a.jpg"
+        },
+        {
+          "name": "LAST",
+          "poster_url": "http://xn--jj0b998aq3cptw.com/file/theme/29_a.jpg"
+        },
+        {
+          "name": "PILGRIM",
+          "poster_url": "http://xn--jj0b998aq3cptw.com/file/theme/24_a.jpg"
+        },
+        {
+          "name": "지옥",
+          "poster_url": "http://xn--jj0b998aq3cptw.com/file/theme/22_a.jpg"
+        },
+        {
+          "name": "다시, 너에게",
+          "poster_url": "http://xn--jj0b998aq3cptw.com/file/theme/21_a.jpg"
+        },
+        {
+          "name": "HEAVEN",
+          "poster_url": "http://xn--jj0b998aq3cptw.com/file/theme/14_a.jpg"
+        },
+        {
+          "name": "냥탐정 셜록캣",
+          "poster_url": "http://xn--jj0b998aq3cptw.com/file/theme/18_a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "official_goldenkey_12",
+      "name": "황금열쇠",
+      "branch_name": "아케이드 천안점",
+      "address": "충청남도 천안시 동남구 먹거리11길 36 2층",
+      "area": "chungnam",
+      "website_url": "http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=12",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=location",
+        "http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=12"
+      ],
+      "aliases": [
+        "황금열쇠 아케이드 천안점"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "괴물",
+          "poster_url": "http://xn--jj0b998aq3cptw.com/file/theme/32_a.jpg"
+        },
+        {
+          "name": "THE R?DDLE",
+          "poster_url": "http://xn--jj0b998aq3cptw.com/file/theme/34_a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "official_keyescape_25",
+      "name": "무비무드",
+      "branch_name": "강남점",
+      "address": "서울 강남구 봉은사로4길 32 지하1층",
+      "area": "gangnam",
+      "website_url": "https://www.keyescape.com/movie_mood.php",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "https://www.keyescape.com/reservation.php",
+        "https://www.keyescape.com/reservation_branch.php",
+        "https://www.keyescape.com/controller/run_proc.php",
+        "https://www.keyescape.com/movie_mood.php"
+      ],
+      "aliases": [
+        "무비무드",
+        "무비무드 강남점"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "HAVE A GOOD TAPE, DAVE"
+        },
+        {
+          "name": "Cat"
+        },
+        {
+          "name": "시아와세 환전소"
+        },
+        {
+          "name": "AFTERLIFE AIRLINES"
+        },
+        {
+          "name": "5관 E열 4번"
+        },
+        {
+          "name": "ONCE OVEN A TIME"
+        }
+      ]
+    },
+    {
+      "id": "official_keyescape_29",
+      "name": "무비무드",
+      "branch_name": "전주점",
+      "address": "전라북도 전주시 홍산남로 60, 402호",
+      "area": "jeonbuk",
+      "website_url": "https://www.keyescape.com/movie_jj.php",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "https://www.keyescape.com/reservation.php",
+        "https://www.keyescape.com/reservation_branch.php",
+        "https://www.keyescape.com/controller/run_proc.php",
+        "https://www.keyescape.com/movie_jj.php"
+      ],
+      "aliases": [
+        "무비무드 전주",
+        "무비무드 전주점"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "HAVE A GOOD TAPE, DAVE(전주)"
+        },
+        {
+          "name": "5관 E열 4번(전주)"
+        },
+        {
+          "name": "AFTERLIFE AIRLINES(전주)"
+        },
+        {
+          "name": "Cat's Lock(전주)"
+        }
+      ]
+    },
+    {
+      "id": "official_keyescape_31",
+      "name": "키이스케이프",
+      "branch_name": "백산방역",
+      "address": "서울시 마포구 서교동 333-23",
+      "area": "hongdae",
+      "website_url": "https://www.keyescape.com/reservation.php",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "https://www.keyescape.com/reservation.php",
+        "https://www.keyescape.com/reservation_branch.php",
+        "https://www.keyescape.com/controller/run_proc.php"
+      ],
+      "aliases": [
+        "키이스케이프 백산방역"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "미명도감: 최초의 어둑시니"
+        },
+        {
+          "name": "미명도감: 이어도사나"
+        }
+      ]
+    },
+    {
+      "id": "official_keyescape_26",
+      "name": "메모리카니발",
+      "branch_name": "에버랜드",
+      "address": "경기 용인시 처인구 포곡읍 에버랜드로 199, 메모리카니발",
+      "area": "gyeonggi",
+      "website_url": "https://www.keyescape.com/reservation.php",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "https://www.keyescape.com/reservation.php",
+        "https://www.keyescape.com/reservation_branch.php",
+        "https://www.keyescape.com/controller/run_proc.php",
+        "https://www.keyescape.com/reservation1.php?zizum_num=26&theme_num=78&theme_info_num=71"
+      ],
+      "aliases": [
+        "메모리카니발",
+        "메모리카니발(키이스케이프X에버랜드)"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "immersive_escape",
+      "themes": [
+        {
+          "name": "Memory of Poppy"
+        },
+        {
+          "name": "Memory of Tony"
+        },
+        {
+          "name": "Memory of Ricky"
+        }
+      ]
+    },
+    {
+      "id": "official_solver_1",
+      "name": "솔버",
+      "branch_name": "건대1호점",
+      "address": "서울특별시 광진구 아차산로 201 지하1층",
+      "area": "konkuk",
+      "website_url": "http://solver-gd.com/sub/03_1.html?JIJEM=S1",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "http://solver-gd.com/sub/01_3.html",
+        "http://solver-gd.com/sub/02.html",
+        "http://solver-gd.com/sub/03_1.html?JIJEM=S1"
+      ],
+      "aliases": [
+        "솔버 1호점"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "LUCID DREAM (자각몽)"
+        },
+        {
+          "name": "COLD CASE (미제 사건)"
+        },
+        {
+          "name": "THE CAGE (케이지)"
+        }
+      ]
+    },
+    {
+      "id": "official_solver_2",
+      "name": "솔버",
+      "branch_name": "건대2호점",
+      "address": "서울특별시 광진구 아차산로 209 지하1층",
+      "area": "konkuk",
+      "website_url": "http://solver-gd.com/sub/03_1.html?JIJEM=S2",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "http://solver-gd.com/sub/01_3.html",
+        "http://solver-gd.com/sub/02.html",
+        "http://solver-gd.com/sub/03_1.html?JIJEM=S2"
+      ],
+      "aliases": [
+        "솔버 2호점"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "Dear Marsy(마르시)"
+        },
+        {
+          "name": "이층 복도 끝 화장실"
+        },
+        {
+          "name": "무채색 인간"
+        }
+      ]
+    },
+    {
+      "id": "official_sowoojoo_1",
+      "name": "소우주",
+      "branch_name": "본점",
+      "address": "경기도 수원시 팔달구 권광로187번길 26 3층",
+      "area": "gyeonggi",
+      "website_url": "http://sowoojoo-escape.com/layout/res/home.php?go=rev.make",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "http://sowoojoo-escape.com/layout/res/home.php?go=location",
+        "http://sowoojoo-escape.com/layout/res/home.php?go=rev.make"
+      ],
+      "aliases": [
+        "소우주"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "풀문",
+          "poster_url": "http://sowoojoo-escape.com/file/theme/9_a.jpg"
+        },
+        {
+          "name": "도고",
+          "poster_url": "http://sowoojoo-escape.com/file/theme/10_a.jpg"
+        },
+        {
+          "name": "마지막 유산",
+          "poster_url": "http://sowoojoo-escape.com/file/theme/11_a.jpg"
+        },
+        {
+          "name": "영포에버",
+          "poster_url": "http://sowoojoo-escape.com/file/theme/13_a.jpg"
+        },
+        {
+          "name": "방과후 추리반 EP1.여고생 살인사건",
+          "poster_url": "http://sowoojoo-escape.com/file/theme/15_a.jpg"
+        },
+        {
+          "name": "방과후 추리반 EP2. 여고생 실종사건",
+          "poster_url": "http://sowoojoo-escape.com/file/theme/16_a.jpg"
+        },
+        {
+          "name": "SPIN - OFF",
+          "poster_url": "http://sowoojoo-escape.com/file/theme/17_a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "official_studioesc",
+      "name": "Studio ESC",
+      "branch_name": "",
+      "address": "서울특별시 강남구 봉은사로18길 70 지하1층",
+      "area": "gangnam",
+      "website_url": "https://studioesc.co.kr/layout/res/home.php?go=rev.make",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "https://studioesc.co.kr/layout/res/home.php?go=main",
+        "https://studioesc.co.kr/layout/res/home.php?go=rev.make"
+      ],
+      "aliases": [
+        "Studio ESC"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "검은마법사",
+          "poster_url": "https://studioesc.co.kr/file/theme/1_a.jpg"
+        },
+        {
+          "name": "하얀마법사",
+          "poster_url": "https://studioesc.co.kr/file/theme/2_a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "official_decoder",
+      "name": "디코더",
+      "branch_name": "",
+      "address": "서울특별시 마포구 와우산로88-1 3층",
+      "area": "hongdae",
+      "website_url": "https://decoder.kr/",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "https://decoder.kr/",
+        "https://decoder.kr/contact_new_test/"
+      ],
+      "aliases": [
+        "Decoder"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "Introverted Thief"
+        },
+        {
+          "name": "Furious Revenge"
+        },
+        {
+          "name": "Tempo Rubato"
+        }
+      ]
+    },
+    {
+      "id": "official_sforest",
+      "name": "비밀의숲",
+      "branch_name": "홍대점",
+      "address": "서울특별시 마포구 잔다리로6길 30 3층",
+      "area": "hongdae",
+      "website_url": "http://sforest.dothome.co.kr/reservation.html",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "http://sforest.dothome.co.kr/",
+        "http://sforest.dothome.co.kr/location.html",
+        "http://sforest.dothome.co.kr/reservation.html"
+      ],
+      "aliases": [
+        "비밀의 숲",
+        "비밀의 숲 홍대점"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "BESTSELLER"
+        },
+        {
+          "name": "OVERKILL"
+        },
+        {
+          "name": "DREAM RAIL"
+        },
+        {
+          "name": "ABYSS"
+        },
+        {
+          "name": "REPLAY"
+        }
+      ]
+    },
+    {
+      "id": "official_escapers_9",
+      "name": "이스케이퍼스",
+      "branch_name": "대구동성로점",
+      "address": "대구광역시 중구 동성로6길 22 4층",
+      "area": "daegu",
+      "website_url": "https://escapersd.com/reservation/9",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "https://escapersd.com/map",
+        "https://escapersd.com/theme/9",
+        "https://escapersd.com/reservation/9"
+      ],
+      "aliases": [
+        "이스케이퍼스 대구점"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "Catch Me If You Can"
+        },
+        {
+          "name": "CIRCUS"
+        },
+        {
+          "name": "Don't think"
+        },
+        {
+          "name": "Phone booth"
+        },
+        {
+          "name": "Welcome to CANDYSHOP"
+        },
+        {
+          "name": "Mungstagram"
+        }
+      ]
+    },
+    {
+      "id": "official_escapers_2",
+      "name": "이스케이퍼스",
+      "branch_name": "홍대2호점",
+      "address": "서울특별시 마포구 와우산로17길 19-24 지하1층",
+      "area": "hongdae",
+      "website_url": "http://www.escapers.co.kr/reservation/2",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "https://escapersd.com/map",
+        "https://escapersd.com/theme/11",
+        "http://www.escapers.co.kr/reservation/2"
+      ],
+      "aliases": [
+        "이스케이퍼스 2호점"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "If you're lost"
+        },
+        {
+          "name": "Fisherman"
+        },
+        {
+          "name": "Mungstagram"
+        },
+        {
+          "name": "What happened to the village of Nemo Nemo?"
+        }
+      ]
+    },
+    {
+      "id": "official_ascape",
+      "name": "ASCAPE",
+      "branch_name": "",
+      "address": "광주광역시 동구 서석로 34-3 4층",
+      "area": "gwangju",
+      "website_url": "https://www.ascape.online/book-1",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "https://www.ascape.online/book-1"
+      ],
+      "aliases": [
+        "ascape",
+        "에스케이프"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "BETA TESTER"
+        },
+        {
+          "name": "WHOM"
+        },
+        {
+          "name": "RED"
+        },
+        {
+          "name": "LINK 2"
+        },
+        {
+          "name": "LINK"
+        }
+      ]
+    },
+    {
+      "id": "official_thecode_chuncheon",
+      "name": "더코드",
+      "branch_name": "춘천점",
+      "address": "강원특별자치도 춘천시 석사동 880-2 팰리스프라자 5층",
+      "area": "gangwon",
+      "website_url": "http://thecode03.kr/booking/booking.php",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "http://thecode03.kr/",
+        "http://thecode03.kr/booking/booking.php"
+      ],
+      "aliases": [],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "세기의 명화를 훔치는 도둑들"
+        },
+        {
+          "name": "다시 시작된 살인사건"
+        },
+        {
+          "name": "냉동창고 : 살인사건 # 2"
+        },
+        {
+          "name": "의문의 동창회"
+        }
+      ]
+    },
+    {
+      "id": "official_themaze_jeju",
+      "name": "더메이즈",
+      "branch_name": "제주점",
+      "address": "제주특별자치도 제주시 신성로13길 25",
+      "area": "jeju",
+      "website_url": "http://www.themazex.co.kr/theme/themaze/03/res01.php",
+      "engine": null,
+      "is_active": true,
+      "verification_status": "official_listing_verified",
+      "verified_at": "2026-12-01",
+      "verification_sources": [
+        "http://www.themazex.co.kr/theme/themaze/02/rooms01.php",
+        "http://www.themazex.co.kr/theme/themaze/03/res01.php"
+      ],
+      "aliases": [
+        "더메이즈엑스"
+      ],
+      "crawler_status": "not_tested",
+      "crawled": false,
+      "experience_type": "escape_room",
+      "themes": [
+        {
+          "name": "이도와이너리"
+        },
+        {
+          "name": "만덕전"
+        },
+        {
+          "name": "백록병원"
+        },
+        {
+          "name": "사라진 요원 M107"
+        }
+      ]
+    }
+  ],
+  "existing_aliases": [
+    {
+      "cafe_id": "99889048",
+      "aliases": [
+        "키이스케이프 LOG_IN 1"
+      ],
+      "verification_sources": [
+        "https://www.keyescape.com/reservation_branch.php"
+      ]
+    },
+    {
+      "cafe_id": "320987184",
+      "aliases": [
+        "키이스케이프 LOG_IN 2"
+      ],
+      "verification_sources": [
+        "https://www.keyescape.com/reservation_branch.php"
+      ]
+    },
+    {
+      "cafe_id": "298789057",
+      "aliases": [
+        "키이스케이프 STATION",
+        "키이스케이프 강남 스테이션점"
+      ],
+      "verification_sources": [
+        "https://www.keyescape.com/reservation_branch.php"
+      ]
+    },
+    {
+      "cafe_id": "400448256",
+      "aliases": [
+        "키이스케이프 강남 더오름점"
+      ],
+      "verification_sources": [
+        "https://www.keyescape.com/reservation.php"
+      ]
+    },
+    {
+      "cafe_id": "1958696909",
+      "aliases": [
+        "황금열쇠 대구점",
+        "황금열쇠 대구동성로점(본점)"
+      ],
+      "verification_sources": [
+        "http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=location"
+      ]
+    },
+    {
+      "cafe_id": "348406652",
+      "aliases": [
+        "미스테리인"
+      ],
+      "verification_sources": [
+        "https://mysterytown.co.kr/layout/res/home.php?go=rev.main&s_type=A&s_zizum=2"
+      ]
+    }
+  ]
+}

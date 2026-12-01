@@ -137,3 +137,7 @@
 개발 화면: `http://localhost:3000/dev/comparison`
 
 원본: [빠방](https://bbabang.net/#home), [전방 카페](https://www.roomescape.co.kr/cafe), [전방 테마](https://www.roomescape.co.kr/theme)
+
+## 2026-12-01 재검증
+
+[공식 확인 신규 카페 19곳·테마 75개 및 별칭 정리](recheck-2026-12-01/README.md). Supabase와 공개 검색 API 반영을 확인했습니다. 예약 시간표 수집 검증은 별도입니다.

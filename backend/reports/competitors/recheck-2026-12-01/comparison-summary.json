@@ -1,0 +1,51 @@
+{
+  "compared_at": "2026-12-01",
+  "competitor_snapshots": {
+    "bbabang": "2026-11-14",
+    "roomescape": "2026-11-15"
+  },
+  "before": {
+    "bbabang": {
+      "cafes": {
+        "matched": 235,
+        "candidate": 102,
+        "missing": 56
+      }
+    },
+    "roomescape": {
+      "cafes": {
+        "matched": 271,
+        "candidate": 112,
+        "missing": 69
+      }
+    }
+  },
+  "after": {
+    "bbabang": {
+      "cafes": {
+        "matched": 258,
+        "candidate": 93,
+        "missing": 42
+      },
+      "themes": {
+        "missing": 246,
+        "cafe_missing": 687,
+        "matched": 961,
+        "candidate": 174
+      }
+    },
+    "roomescape": {
+      "cafes": {
+        "candidate": 103,
+        "matched": 295,
+        "missing": 54
+      },
+      "themes": {
+        "matched": 692,
+        "missing": 138,
+        "cafe_missing": 355,
+        "candidate": 102
+      }
+    }
+  }
+}
