@@ -29,15 +29,23 @@ def evaluate(reports, manifest, shards=12, minimum_percent=90):
         errors.append('DB/실행 오류 또는 분류되지 않은 실패')
     if failures:
         warnings.append(f'{len(failures)}개 카페 수집 실패 — 정상 저장된 카페와 별도로 확인 필요')
+    durations = [r['duration_seconds'] for r in reports if isinstance(r.get('duration_seconds'), (int, float))]
+    longest = max(durations) if durations else None
+    if longest is not None and longest >= 540:
+        warnings.append(f'최장 수집 그룹 {longest:.0f}초 — 10분 주기 여유 부족' if longest < 600 else f'최장 수집 그룹 {longest:.0f}초 — 10분 목표 초과, 후속 실행 지연 가능')
     return {'status': 'failure' if errors else 'partial' if failures else 'success',
             'total': len(expected), 'published': published, 'failed': len(failures),
-            'errors': errors, 'warnings': warnings, 'failures': failures}
+            'errors': errors, 'warnings': warnings, 'failures': failures,
+            'timing': {'collection_budget_seconds': 600, 'longest_shard_seconds': longest, 'reported_shards': len(durations)}}
 
 
 def markdown(result):
     lines = ['# 전국 예약 시간표 수집 결과', '',
              f"상태: **{result['status']}** · 대상 {result['total']} · 정상 저장 {result['published']} · 실패 {result['failed']}", '',
              '개별 사이트 실패는 DB의 실패 상태와 아래 목록에 유지합니다. DB/실행 오류, 결과 누락, 정상 저장률 90% 미만은 전체 실행을 실패 처리합니다.', '']
+    timing = result.get('timing', {})
+    if timing.get('longest_shard_seconds') is not None:
+        lines += [f"최장 수집 그룹: {timing['longest_shard_seconds']:.0f}초 / 목표 600초 (설치·집계·다음 실행 대기 제외)", '']
     lines += ['- ' + text for text in result['errors'] + result['warnings']]
     if result['failures']:
         lines += ['', '| 수집기 | 카페 ID | 원인 |', '|---|---|---|']

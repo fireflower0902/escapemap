@@ -104,3 +104,19 @@ class ScheduledHealthTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+def test_ten_minute_budget_is_reported_without_hiding_site_failures():
+    reports, manifest = ScheduledHealthTests().reports(failed=8)
+    for r in reports: r['duration_seconds'] = 400
+    reports[0]['duration_seconds'] = 601
+    result = summarize_scheduled.evaluate(reports, manifest)
+    assert result['status'] == 'partial'
+    assert result['timing']['longest_shard_seconds'] == 601
+    assert any('10분 목표 초과' in w for w in result['warnings'])
+    assert '601초 / 목표 600초' in summarize_scheduled.markdown(result)
+
+def test_missing_historical_timing_is_not_reported_as_zero():
+    result = summarize_scheduled.evaluate(*ScheduledHealthTests().reports())
+    assert result['timing']['longest_shard_seconds'] is None
+    assert result['timing']['reported_shards'] == 0
