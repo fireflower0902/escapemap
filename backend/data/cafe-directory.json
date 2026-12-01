@@ -1611,7 +1611,11 @@
       "area": "gangnam",
       "website_url": "https://studioesc.co.kr/",
       "engine": null,
-      "is_active": true
+      "is_active": true,
+      "aliases": [
+        "Studio ESC",
+        "StudioESC"
+      ]
     },
     {
       "id": "1908328454",
@@ -4973,7 +4977,7 @@
       "area": "gangnam",
       "website_url": "https://studioesc.co.kr/layout/res/home.php?go=rev.make",
       "engine": null,
-      "is_active": true,
+      "is_active": false,
       "verification_status": "official_listing_verified",
       "verified_at": "2026-12-01",
       "verification_sources": [
@@ -4985,7 +4989,8 @@
       ],
       "crawler_status": "not_tested",
       "crawled": false,
-      "experience_type": "escape_room"
+      "experience_type": "escape_room",
+      "duplicate_of": "1908100709"
     },
     {
       "id": "official_thecode_chuncheon",

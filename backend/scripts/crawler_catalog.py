@@ -55,13 +55,13 @@ def catalog_entry(path: Path) -> dict:
             selections[key] = {}
             for branch, cid in value.items():
                 selections[key][str(branch)] = [str(cid['cafe_id'])] if isinstance(cid, dict) and cid.get('cafe_id') else [cid] if isinstance(cid, str) else []
-                if isinstance(cid, str) and cid.isdigit():
+                if isinstance(cid, str):
                     meta = (config.get('CAFE_META') or {}).get(branch, {})
                     cafes[cid] = {'cafe_id': cid, **(meta if isinstance(meta, dict) else {})}
         if key == 'BRANDS' and isinstance(value, list):
             for brand in value:
                 for cid in brand.get('shop_map', {}).values():
-                    if isinstance(cid, str) and cid.isdigit():
+                    if isinstance(cid, str):
                         cafes[cid] = {'cafe_id': cid}
     if config.get('CAFE_ID'):
         cid = str(config['CAFE_ID'])

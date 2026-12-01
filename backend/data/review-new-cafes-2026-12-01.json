@@ -1,0 +1,66 @@
+[
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "official_goldenkey_5"
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "official_goldenkey_6"
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "official_goldenkey_11"
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "official_goldenkey_12"
+  },
+  {
+    "script": "sync_sinbiweb_db",
+    "cafe_id": "official_sowoojoo_1"
+  },
+  {
+    "script": "sync_keyescape_db",
+    "cafe_id": "official_keyescape_25"
+  },
+  {
+    "script": "sync_keyescape_db",
+    "cafe_id": "official_keyescape_29"
+  },
+  {
+    "script": "sync_keyescape_db",
+    "cafe_id": "official_keyescape_31"
+  },
+  {
+    "script": "sync_keyescape_db",
+    "cafe_id": "official_keyescape_26"
+  },
+  {
+    "script": "sync_studioesc_db",
+    "cafe_id": "1908100709"
+  },
+  {
+    "script": "sync_verified_html_db",
+    "cafe_id": "official_solver_1"
+  },
+  {
+    "script": "sync_verified_html_db",
+    "cafe_id": "official_solver_2"
+  },
+  {
+    "script": "sync_verified_html_db",
+    "cafe_id": "official_thecode_chuncheon"
+  },
+  {
+    "script": "sync_escapetop_db",
+    "cafe_id": "official_sforest"
+  },
+  {
+    "script": "sync_escapers_new_db",
+    "cafe_id": "official_escapers_9"
+  },
+  {
+    "script": "sync_escapers_new_db",
+    "cafe_id": "official_escapers_2"
+  }
+]

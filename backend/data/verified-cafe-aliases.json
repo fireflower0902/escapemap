@@ -5,7 +5,8 @@
     "27354377": "official_xcape_xc",
     "1599918263": "official_xcape_sw",
     "1516889516": "official_xcape_nc",
-    "367178846": "1825220691"
+    "367178846": "1825220691",
+    "official_studioesc": "1908100709"
   },
   "theme_aliases": {
     "1551717206__기억의_틈": "official_xcape_gn__기억의_틈",
@@ -26,7 +27,9 @@
     "1599918263__기묘한날개짓": "official_xcape_sw__기묘한날개짓",
     "1599918263__숨바꼭질": "official_xcape_sw__숨바꼭질",
     "1599918263__인지상점": "official_xcape_sw__인지상점",
-    "1599918263__제물의_밤": "official_xcape_sw__제물의_밤"
+    "1599918263__제물의_밤": "official_xcape_sw__제물의_밤",
+    "official_studioesc__검은마법사": "1908100709__검은마법사__The_Dark_Enchanter_",
+    "official_studioesc__하얀마법사": "1908100709__하얀마법사__The_Pure_Enchanter_"
   },
   "verified_at": "2026-11-22",
   "sources": [

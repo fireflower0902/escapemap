@@ -1,0 +1,35 @@
+name: 신규 카페 정기 편입 전 읽기 전용 검증
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: read-only-new-cafe-review
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      TZ: Asia/Seoul
+      CRAWL_SEOUL_ONLY: 'false'
+      SKIP_META_WRITES: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --frozen
+      - run: uv run python scripts/review_live_crawlers.py --manifest data/review-new-cafes-2026-12-01.json --output reports/new-cafe-review --shard ${{ matrix.shard }} --shards 6
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: new-cafe-review-${{ matrix.shard }}
+          path: backend/reports/new-cafe-review/
+          retention-days: 7

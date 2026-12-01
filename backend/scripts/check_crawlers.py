@@ -100,6 +100,12 @@ class MemoryStore:
                 self.data['cafes'] = {str(row['id']): dict(row)
                                       for row in db.execute('SELECT * FROM cafe')}
 
+        # Verified directory includes catalog additions newer than the legacy SQLite seed.
+        directory = ROOT / 'data/cafe-directory.json'
+        if directory.exists():
+            for cafe in json.loads(directory.read_text())['cafes']:
+                self.data.setdefault('cafes', {})[str(cafe['id'])] = copy.deepcopy(cafe)
+
     def collection(self, name):
         return Collection(self, name)
 

@@ -43,6 +43,10 @@ REQUEST_DELAY = 0.5
 
 # zizum_num → 카카오 place_id (cafe.id)
 BRANCH_MAP = {
+    25: "official_keyescape_25",
+    29: "official_keyescape_29",
+    31: "official_keyescape_31",
+    26: "official_keyescape_26",
     3:  "1405262610",  # 강남점
     14: "400448256",   # 강남 더오름
     16: "916422770",   # 우주라이크
@@ -55,6 +59,9 @@ BRANCH_MAP = {
     9:  "1637143499",  # 부산점
     7:  "48992610",    # 전주점
 }
+
+
+
 
 
 # ── 크롤링 함수 ────────────────────────────────────────────────────────────────
